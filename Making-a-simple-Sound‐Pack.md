@@ -91,10 +91,10 @@ sounds/
 Now we can point loaforcsSoundAPI to this by creating this sound def:
 ```json
 {
-    "sound": "main_menu/music"
+    "sound": "main_menu/music.ogg"
 }
 ```
-We also don't need to include `sounds/` or the file extension, loaforcsSoundAPI will automatically pick that up.
+We also don't need to include `sounds/`, loaforcsSoundAPI will automatically add that for us.
 
 ### Combining it all
 We now have all the parts needed to create a sound replacement:
