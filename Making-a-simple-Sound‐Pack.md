@@ -1,7 +1,7 @@
 Before we begin make sure you have enabled `LogLevels` to be `All` under `[Logging.Console]` and `[Logging.Disk]`. loaforcsSoundAPI will output valuable information on the debug channels. This tutorial will also assume you already have sounds you want to replace.
 
 > [!IMPORTANT]
-> loaforcsSoundAPI currently only supports `.ogg`! Make sure to convert your files!
+> loaforcsSoundAPI currently supports `.ogg`, `.wav` and `.mp3`! Make sure to convert your files!
 
 ## Getting a Sound-Pack to load
 loaforcsSoundAPI automatically scans the `BepInEx/plugins` folder for potential Sound-Packs. It needs a `sound_pack.json` inside the root folder for it to be picked up correctly.
