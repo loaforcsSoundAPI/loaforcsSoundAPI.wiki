@@ -2,6 +2,8 @@ Before we begin make sure you have enabled `LogLevels` to be `All` under `[Loggi
 
 > [!IMPORTANT]
 > loaforcsSoundAPI currently supports `.ogg`, `.wav` and `.mp3`! Make sure to convert your files!
+>
+> Everything is case-sensitive! So make sure to check that you've got the correct case, most of the time it is `lowercase_with_underscores`
 
 ## Getting a Sound-Pack to load
 loaforcsSoundAPI automatically scans the `BepInEx/plugins` folder for potential Sound-Packs. It needs a `sound_pack.json` inside the root folder for it to be picked up correctly.
