@@ -1,7 +1,7 @@
 Before we begin make sure you have enabled `LogLevels` to be `All` under `[Logging.Console]` and `[Logging.Disk]`. loaforcsSoundAPI will output valuable information on the debug channels. This tutorial will also assume you already have sounds you want to replace.
 
 > [!IMPORTANT]
-> loaforcsSoundAPI currently supports `.ogg`, `.wav` and `.mp3`! Make sure to convert your files!
+> loaforcsSoundAPI currently supports `.ogg`, `.wav` and `.mp3` (experimental)! Make sure to convert your files!
 >
 > Everything is case-sensitive! So make sure to check that you've got the correct case, most of the time it is `lowercase_with_underscores`
 
@@ -107,7 +107,7 @@ We now have all the parts needed to create a sound replacement:
             "matches": "MenuManager:Menu1",
             "sounds": [
                 {
-                    "sound": "main_menu/music"
+                    "sound": "main_menu/music.ogg"
                 }
             ]
         }
