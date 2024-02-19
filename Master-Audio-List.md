@@ -16,7 +16,7 @@
 # Trivia
 
 - BreakerBoxOpen/Close and DoorOpen/Close are actually inverted
-- The store dropship plays music for 29 seconds
+- The store dropship plays music for ~30 seconds
 - The jester's windup time varies by ~5 seconds
 - The Nutcracker's music resets every time it fires
 - JetpackThrust1 has to be extremely loud to sound normal volume ingame
@@ -27,7 +27,6 @@
 - MaskComedyAttach is the sound for having the mask be attached to your face, 
 	but ironically the sound source isn't attached to the player and just stays where it started playing in the world. 
 	This is likely a bug
-- LongRoar plays when the thumper first spots you, ShortRoar plays if it spots you again shortly after losing sight of you
 - WoodCreak is an ambient sound, not to be confused with WoodB which is the sound for walking on the wooden floor of the mansion, 
 	not to be confused with WoodStep which is for walking on the stairs and bookshelves of the mansion (zeek, why)
 - "HighAction1" and "HighAction2" play when you are in immediate danger/see something scary, with the three crossfading in volume depending on how dangerous the environment is. 
