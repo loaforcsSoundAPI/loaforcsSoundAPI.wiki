@@ -764,11 +764,13 @@ The list structure goes as follows:
   - MouthDog:Stomp3double
     - Footsteps
 
-- MouthDogModel
+- MouthDogModel:
   - VoiceAudio:Breathe1
     - [Looping] calm breathing
   - VoiceAudio:growl (not a typo)
-    - Eyeless dog investigating sound source
+    - Investigating noise source
+  - VoiceAudio:Roar
+    - About to attack noise source
   - VoiceAudio:StunDog
     - Hit by Zap gun
   - VoiceAudio:KillPlayer
@@ -800,7 +802,7 @@ The list structure goes as follows:
     - Hit ground after falling
 - CentipedeModel
   - VoiceSFX:monsterNoiseB (lowercase is not a mistake)
-    - Begin falling from ceiling
+    - Begin falling from ceiling*
 - MeatyHit
   - Unknown!!!
 
@@ -816,7 +818,7 @@ The list structure goes as follows:
   - FarWideSFX:DistantRumble3
     - Far away footsteps
   - CloseWideSFX:FGiantEatPlayerSFX
-    - Eating player
+    - Player death: Killed by Forest Giant
   - CloseWideSFX:GiantStomp1
   - CloseWideSFX:GiantStomp2
   - CloseWideSFX:GiantStomp3
@@ -849,35 +851,38 @@ The list structure goes as follows:
   - VoiceSFX:Laugh2
     - Laugh tracks
 
-- DressGirl: (When moving)
-  - Breath1
-  - Breath2
-  - Breath3
-    - Occasionally plays while manifested
-  - Breathing
-    - [Looping] Breathing while manifested
-  - SkipWalk
-    - Walking out of sight before demanifesting
-  - SkipWalk1
-  - SkipWalk2
-  - SkipWalk3
-  - SkipWalk4
-  - SkipWalk5
-  - SkipWalk6
-    - Footsteps while chasing player
-  - Stepping1
-    - Occasionally plays when manifests
-  - Wheeze
-    - Occasionally plays when manifests
-  - Laugh1
-  - Laugh2
-    - Laugh tracks
+- (Null)
+  - DressGirl: (When moving)
+    - Breath1
+    - Breath2
+    - Breath3
+      - Occasionally plays while manifested
+    - Breathing
+      - [Looping] Breathing while manifested
+    - SkipWalk
+     - Walking out of sight before demanifesting
+    - SkipWalk1
+    - SkipWalk2
+    - SkipWalk3
+    - SkipWalk4
+    - SkipWalk5
+    - SkipWalk6
+      - Footsteps while chasing player
+    - Stepping1
+      - Occasionally plays when manifests
+    - Wheeze
+      - Occasionally plays when manifests
+    - Laugh1
+    - Laugh2
+      - Laugh tracks
+
+- PlayerRagdollHeadBurst Variant:
+  - ExplodeHeadSFX:ExplodeHead
+    - Player death: Killed by little girl
 
 - (Null)
   - BellChimeAmbience
     - [Looping] Ambience while manifested
-  - ExplodeHead
-    - Player death: Killed by little girl
   - ExplodeHeadSecondarySFX
     - Secondary sound after being killed
 	
@@ -893,7 +898,7 @@ The list structure goes as follows:
 
 - (Null)
   - HoarderBug:Angry
-    - [Looping] Hostility background noise
+    - [Looping] Hostility noise
   - HoarderBug:BugWalk1
   - HoarderBug:BugWalk2
   - HoarderBug:BugWalk3
@@ -986,7 +991,7 @@ The list structure goes as follows:
   - CreatureSFX:BirdScreech1
   - CreatureSFX:BirdScreech2
     - Plays randomly when flying
-  - FlappingAudio (1):DoublewingFlapConstant
+  - FlappingAudio:DoublewingFlapConstant
     - [Looping] While flying
   - KillDoublewing!!!
     - Manticoil death
@@ -1062,7 +1067,7 @@ The list structure goes as follows:
     - Preparing to create smoke cloud
   - CreatureVoice:BitePlayer
     - Attack player
-  - CreatureSFXStomp
+  - CreatureSFX:Stomp
     - Ground slam when approached
   - CreatureVoice:Frighten1
   - CreatureVoice:Frighten3
@@ -1073,9 +1078,9 @@ The list structure goes as follows:
   - FootstepSFX:Step2
   - FootstepSFX:Step3
   - FootstepSFX:Step4
-  - CreatureSFXPuffSFX
+  - CreatureSFX:PuffSFX
     - Create smoke cloud
-  - CreatureSFXRattleTail
+  - CreatureSFX:RattleTail
     - Shake tail
 
 </details>
