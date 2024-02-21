@@ -277,6 +277,15 @@ Valid GameObjects: HangarShip(In Ship), Props(Outside), Audios(Applies to some P
     - ItemAudio:ShovelPickUp
   - Drop
     - PickleJar:DropGlass1
+- Key
+  - Pickup
+    - ItemAudio:GrabKey
+  - Drop
+    - Key:DropKey
+  - Unequip
+    - Key:PocketKey
+  - Equip
+    - Key:GrabKey
 - Large axle
   - Pickup
     - ItemAudio:ShovelPickUp
@@ -347,7 +356,7 @@ Valid GameObjects: HangarShip(In Ship), Props(Outside), Audios(Applies to some P
   - Drop
     - RobotToy:DropPlasticLarge
   - Holding
-    - RobotToy:RobotToyCheerRobotToyCheer
+    - RobotToy:RobotToyCheer
       - [Looping] Sound when in inventory
 - Rubber ducky
   - Pickup
@@ -1545,6 +1554,10 @@ The list structure goes as follows:
 - (Unknown!!!):IcecreamTruckFar
   - [Looping] Dropship music when inside
 - (Unknown!!!):IcecreamTruckV2
+  - [Looping] Dropship music
+- (Unknown!!!):IcecreamTruckV2ChristmasFar
+  - [Looping] Dropship music when inside
+- (Unknown!!!):IcecreamTruckV2Christmas
   - [Looping] Dropship music
 - Audios:LevellingAudio:IncreaseLevel
   - Player XP level increasing sound
