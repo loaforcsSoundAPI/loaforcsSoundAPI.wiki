@@ -428,7 +428,6 @@ Valid GameObjects: HangarShip(In Ship), Props(Outside), Audios(Applies to some P
     - Boombox:BoomboxMusic3
     - Boombox:BoomboxMusic4
     - Boombox:BoomboxMusic5Zedfox
-    - Boombox:DropHeavyBox1
       - Boombox songs
   - Stop
     - Boombox:BoomboxStop
@@ -960,21 +959,24 @@ The list structure goes as follows:
 <details>
 <summary>Earth Leviathan</summary>
 
-- SandWorm:
-  - BurrowingGrowl1
-    - Pre-emerge sound
-  - BurrowingRumble1
-  - BurrowingRumble2
-  - BurrowingRumble3
-    - [Looping] In proximity to player
-  - BurrowingRumbleLoud1
-    - Pre-emerge sound
-  - EmergeFromGround1
-    - Emerge from ground
-  - SandWormRoar
-  - SandWormRoar2
+- (Null)
+  - SandWorm:
+    - BurrowingGrowl1
+      - Pre-emerge sound
+    - BurrowingRumble1
+    - BurrowingRumble2
+    - BurrowingRumble3
+      - [Looping] In proximity to player
+    - BurrowingRumbleLoud1
+      - Pre-emerge sound
+    - EmergeFromGround1
+      - Emerge from ground
+
+- Bone.002
+  - VoiceAudio:SandWormRoar
+  - VoiceAudio:SandWormRoar2
     - Roar after emerging
-	
+
 - LandingPosition:
   - GroundAudio:TunnelIntoGround1
     - Impact ground after emerging
