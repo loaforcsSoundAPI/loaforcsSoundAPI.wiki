@@ -2030,3 +2030,120 @@ Stormy:StrikeAudio: / Stormy:StrikeAudioB:
   - Player footsteps
 
 </details>
+
+# Other mods
+
+<details>
+<summary>Diversity</summary>
+
+
+Ambience & Misc:
+
+- AmbienceAudio:ambience 
+  - Bracken personal space
+- Sound:steam
+- Sound:lightbuzz
+- Sound:lighton
+- OneShotSound:heartbeat
+
+
+Bracken:
+
+- OneShotSound:brakenScream
+- Target:you're next
+
+
+Dress Girl:
+
+- Target:voice_Insert 1
+- Target:voice_Insert 2
+- Target:voice_Insert 3
+- Target:voice_Insert 4
+- Target:voice_Insert 5
+- Target:voice_Insert 6
+- Target:voice_Insert 7
+- Target:voice_Insert 8
+- Target:voice_Insert 9
+- Target:voice_Insert 10
+- Target:voice_Insert 11
+- Target:voice_Insert 12
+- Target:voice_Insert 14
+- Target:voice_Insert 15
+- Target:voice_Insert 16
+- Target:voice_Insert 17
+- Target:voice_Insert 18
+  - Dress Girl voice over Radio
+
+- Sound:voice_Insert 1
+- Sound:voice_Insert 2
+- Sound:voice_Insert 3
+- Sound:voice_Insert 4
+- Sound:voice_Insert 5
+- Sound:voice_Insert 6
+- Sound:voice_Insert 7
+- Sound:voice_Insert 8
+- Sound:voice_Insert 9
+- Sound:voice_Insert 10
+- Sound:voice_Insert 11
+- Sound:voice_Insert 12
+- Sound:voice_Insert 14
+- Sound:voice_Insert 15
+- Sound:voice_Insert 16
+- Sound:voice_Insert 17
+- Sound:voice_Insert 18
+  - Dress Girl voice normal
+
+Walker:
+
+- Sound:DoorSlam1
+- Sound:DoorSlam2
+- Sound:step1
+- Sound:step2
+- Sound:step3
+- Sound:step4
+- Walker:glitch:glitch
+
+Walker's stairs:
+
+- stairs:MainSource:main
+  - Main ambience
+- stairs:LowSource:low1
+  - Low intensity ambience
+- stairs:MidSource:mid1
+- stairs:MidSource:mid2
+- stairs:MidSource:mid3
+  - Mid intensity ambience
+- stairs:HighSource:high1
+  - High intensity ambience
+- stairs:ShortSource:short1
+- stairs:ShortSource:short2
+- stairs:ShortSource:short3
+  - Short/quick ambience
+- stairs:RumbleSource:Rumble1
+- stairs:RumbleSource:Rumble2
+  - Rumble SFX
+
+Speaker:
+
+- Cube.005:SpeakerAudio:Welcome_1
+- Cube.005:SpeakerAudio:Welcome_2
+- Cube.005:SpeakerAudio:Terminal_Error_With_Laugh
+- Cube.005:SpeakerAudio:Terminal_Error_No_Laugh
+- Cube.005:SpeakerAudio:Terminal_Error_2
+- Sound:Dog_Spawn_Or_When_Close_to_Ship
+- Sound:Attempt_To_Shut_Off_Speaker
+- Sound:Turning_Off_Speaker_2
+- Cube.005:SpeakerAudio:Eject_1
+- Cube.005:SpeakerAudio:Eject_2
+- Cube.005:SpeakerAudio:Loading_Back_In_After_An_Eject
+- Cube.005:SpeakerAudio:Return_From_Eject_2
+- Cube.005:SpeakerAudio:0_Days_Left
+- Cube.005:SpeakerAudio:0_Days_Left_2
+- Cube.005:SpeakerAudio:Reaching_Quota
+- Cube.005:SpeakerAudio:Reaching_Quota_2
+- Cube.005:SpeakerAudio:Reaching_Quota_Again
+- Cube.005:SpeakerAudio:Reaching_Quota_Again_2
+
+Provided by IntegrityChaos <1093317421714116750>
+
+</details>
