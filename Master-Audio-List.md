@@ -2147,3 +2147,28 @@ Speaker:
 Provided by IntegrityChaos <1093317421714116750>
 
 </details>
+
+<details>
+<summary>FacilityMeltdown</summary>
+
+
+During Meltdown:
+- WarningAnnouncerHandler:warning1
+- WarningAnnouncerHandler:warning2
+- WarningAnnouncerHandler:warning3
+- WarningAnnouncerHandler:warning4
+  - Responsible for warning voice that plays randomly through the meltdown.
+- MeltdownHandler:music
+  - Meltdown music
+- Shockwave:shockwave
+  - Sound is played when player is hit by shockwave (im like 5% sure this works lol)
+- FacilityExplosion:final explosion
+  - Played when the fireball appears
+
+Items:
+- GeigerCounterItem:low radiation
+- GeigerCounterItem:medium radiation
+- GeigerCounterItem:high radiation
+  - These are all looping audio sources and their volume is changed dynamically based on the radiation nearby.
+
+</details>
