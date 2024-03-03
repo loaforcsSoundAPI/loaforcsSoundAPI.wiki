@@ -457,8 +457,11 @@ Valid GameObjects: HangarShip(In Ship), Props(Outside), Audios(Applies to some P
     - ItemAudio:GrabFlashlight
   - Drop
     - BBFlashlight:DropFlashlight
+	  - Basic Flashlight
+	- FlashlightItem:DropFlashlight
+	  - Pro-Flashlight
   - Use
-    - FlashlightClick
+    - FlashlightItem:FlashlightClick
       - Toggle Pro-flashlight
     - BBFlashlight:FlashlightClickMini
     - BBFlashlight:FlashlightClickMini2
@@ -497,15 +500,7 @@ Valid GameObjects: HangarShip(In Ship), Props(Outside), Audios(Applies to some P
       - Lockpicker place on door
     - SteelDoorMapModel:LockPickerItem:LockPickerPicking
       - [Looping] Lockpicker while picking door
-	  
-- Pro-flashlight
-  - Pickup
-    - ItemAudio:GrabFlashlight
-  - Drop
-    - FlashlightItem:DropFlashlight
-  - Use
-    - FlashlightItem:FlashlightClick
-	
+
 - Radar-booster
   - Drop
     - RadarBoosterDevice:GhostDeviceHitGround
