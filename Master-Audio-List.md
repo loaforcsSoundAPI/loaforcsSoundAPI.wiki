@@ -437,7 +437,7 @@ Valid GameObjects: HangarShip(In Ship), Props(Outside), Audios(Applies to some P
   - Drop
     - ExtensionLadderItem:DropMetalBox
   - Use
-    - ExtensionLadderItem:ExtensionLadderAlarm
+    - ExtensionLadderItem:LadderAudio:ExtensionLadderAlarm
       - [Looping] Ladder time out alarm
     - ExtensionLadderItem:LadderAudio:ExtensionLadderExtend
       - Ladder extend
