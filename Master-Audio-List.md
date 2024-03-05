@@ -1619,7 +1619,7 @@ The list structure goes as follows:
   - Light flicker inside, used by: Little girl demanifest, pulling apparatus
 - TelevisionContainer:TVAudio:LightningAudio
   - Ship decor television
-- Stormy:StrikeAudio: / Stormy:StrikeAudioB: / Stormy:StrikeAudioTargeted:
+- Stormy:StrikeAudio:(strike random location) / Stormy:StrikeAudioB:(strike random location) / Stormy:StrikeAudioTargeted:(strike item on ground/in inventory)
   - LightningStrike1
   - LightningStrike2
   - LightningStrike3
@@ -2165,5 +2165,60 @@ Items:
 - GeigerCounterItem:medium radiation
 - GeigerCounterItem:high radiation
   - These are all looping audio sources and their volume is changed dynamically based on the radiation nearby.
+
+</details>
+
+<details>
+<summary>NeedyCats</summary>
+
+- (Null)
+  - ItemAudio:
+    - Cat_Pickup
+  - Cat:
+    - Cat_Drop
+    - Cat_CalmDown
+      - Pet cat
+    - CatMeow1
+    - CatMeow2
+    - CatMeow3
+      - Random calm sounds
+    - Cat_Flee1
+    - Cat_Flee2
+    - Cat_Flee3
+      - Cat run when attacked by enemy	
+  - CatFood:
+    - CatFoodRemoveLid2
+    - DropPlastic1
+    - ShovelPickUp
+
+</details>
+
+<details>
+<summary>Mimics</summary>
+
+- MimicDoor:
+  - growlSFX:growlSFX
+    - Hit door with shovel
+  - doorSFX:doorSFX
+    - Door sound when attacking
+
+- Root:
+  - mimicSFX:mimicSFX
+    - Sound when attacking
+	
+[Timing]
+doorSFX and mimicSFX play at the same time when Mimic is attacking, time your audio manually to sync up with animation
+
+doorSFX
+- Door fly open: 0ms
+- Door slam shut: 3500ms
+
+mimicSFX
+- Initial scream: 0ms
+- Kill player: 500ms
+- Close mouth (first time) after killing player: 860ms
+- Close mouth (second time) after killing player: 1200ms
+- Close mouth (third time) after killing player: 1800ms
+- Scream before sliding back down tunnel: 2300ms
 
 </details>
