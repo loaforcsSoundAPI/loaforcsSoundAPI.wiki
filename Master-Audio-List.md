@@ -752,6 +752,8 @@ The list structure goes as follows:
 - PlayerRagdollSpring Variant:
   - KillPlayerSpring
     - Player death: Killed by Coilhead
+  - ExplodeHeadSecondarySFX
+    - Secondary sound after being killed
 
 </details>
 
@@ -886,8 +888,6 @@ The list structure goes as follows:
 - (Null)
   - BellChimeAmbience
     - [Looping] Ambience while manifested
-  - ExplodeHeadSecondarySFX
-    - Secondary sound after being killed
 	
 - HangarShip:
   - FlashlightItem:FlashlightFlicker
@@ -1630,9 +1630,9 @@ The list structure goes as follows:
   - Inside lights turn on
 - LockpickPlayer
   - Unused
-- Audios:MovementAudio:LoudCreak1
-- Audios:MovementAudio:LoudCreak2
-- Audios:MovementAudio:LoudCreak3
+- SoundManager:AmbienceSource:LoudCreak1
+- SoundManager:AmbienceSource:LoudCreak2
+- SoundManager:AmbienceSource:LoudCreak3
   - Ambience when inside
 - LowAction:LowAction
   - [Looping] Player is in danger background sound (explained in trivia section)
@@ -1904,14 +1904,10 @@ The list structure goes as follows:
   - Item thunder strike buildup warning
 - (Unknown!!!):StormyRain
   - [Looping] Rain with thunder
-- Audios:MovementAudio:StrangeNoise1
-- Audios:MovementAudio:StrangeNoise1_0
-- Audios:MovementAudio:StrangeNoise2
-- Audios:MovementAudio:StrangeNoise2_0
-- Audios:MovementAudio:StrangeNoise3
-- Audios:MovementAudio:StrangeNoise3_0
-- Audios:MovementAudio:StrangeNoise4
-- Audios:MovementAudio:StrangeNoise4_0
+- SoundManager:AmbienceSource:StrangeNoise1
+- SoundManager:AmbienceSource:StrangeNoise2
+- SoundManager:AmbienceSource:StrangeNoise3
+- SoundManager:AmbienceSource:StrangeNoise4
   - Ambience
 - Audios:UIAudio:SuckedIntoSpace
   - Ship ejection when failed to meet quota
@@ -1973,8 +1969,8 @@ Stormy:StrikeAudio: / Stormy:StrikeAudioB:
   - [Looping] Monsters crawling through vent
 - VentEntrance:VentOpen1
   - Monsters appearing from vent
-- Audios:MovementAudio:VoiceCry
-- Audios:MovementAudio:VoiceCry2
+- SoundManager:AmbienceSource:VoiceCry
+- SoundManager:AmbienceSource:VoiceCry2
   - Ambience when inside
 - ReverbTriggers:ShipBumpSFX:VoiceHey
 	Ambience when inside
@@ -2034,7 +2030,7 @@ Stormy:StrikeAudio: / Stormy:StrikeAudioB:
 
 Ambience & Misc:
 
-- AmbienceAudio:ambience 
+- AmbienceAudio:ambience
   - Bracken personal space
 - Sound:steam
 - Sound:lightbuzz
@@ -2045,7 +2041,9 @@ Ambience & Misc:
 Bracken:
 
 - OneShotSound:brakenScream
+  - Global scream after removing apparatus from socket
 - Target:you're next
+  - Voice line played in walkie-talkie when Bracken kills the player who removed the apparatus
 
 
 Dress Girl:
@@ -2096,20 +2094,20 @@ Walker:
 - Sound:step2
 - Sound:step3
 - Sound:step4
-- Walker:glitch:glitch
+- [Looping] Walker:glitch:glitch
 
 Walker's stairs:
 
 - stairs:MainSource:main
-  - Main ambience
+  - [Looping] Main ambience
 - stairs:LowSource:low1
-  - Low intensity ambience
+  - [Looping] Low intensity ambience
 - stairs:MidSource:mid1
 - stairs:MidSource:mid2
 - stairs:MidSource:mid3
-  - Mid intensity ambience
+  - [Looping] Mid intensity ambience
 - stairs:HighSource:high1
-  - High intensity ambience
+  - [Looping] High intensity ambience
 - stairs:ShortSource:short1
 - stairs:ShortSource:short2
 - stairs:ShortSource:short3
@@ -2144,7 +2142,7 @@ Provided by IntegrityChaos <1093317421714116750>
 </details>
 
 <details>
-<summary>FacilityMeltdown</summary>
+<summary>Facility Meltdown</summary>
 
 
 During Meltdown:
@@ -2169,7 +2167,7 @@ Items:
 </details>
 
 <details>
-<summary>NeedyCats</summary>
+<summary>Needy Cats</summary>
 
 - (Null)
   - ItemAudio:
@@ -2178,9 +2176,9 @@ Items:
     - Cat_Drop
     - Cat_CalmDown
       - Pet cat
-    - CatMeow1
-    - CatMeow2
-    - CatMeow3
+    - Cat_Meow1
+    - Cat_Meow2
+    - Cat_Meow3
       - Random calm sounds
     - Cat_Flee1
     - Cat_Flee2
@@ -2220,5 +2218,78 @@ mimicSFX
 - Close mouth (second time) after killing player: 1200ms
 - Close mouth (third time) after killing player: 1800ms
 - Scream before sliding back down tunnel: 2300ms
+
+</details>
+
+<details>
+<summary>Rolling Giant</summary>
+
+- PlayerRagdollRollingGiant Variant:
+  - ExplodeHeadSFX:KillPlayerSpring
+    - Killed by Rolling Giant
+  - ExplodeHeadSFX2:ExplodeHeadSecondarySFX
+    - Secondary sound after being killed
+
+- RollingGiant:
+  - RollingSFX:MovingLoop
+    - [Looping] Constant rolling sound
+  - VoiceSFX:Stopped1
+  - VoiceSFX:Stopped2
+  - VoiceSFX:Stopped3
+  - VoiceSFX:Stopped4
+  - VoiceSFX:Stopped5
+
+</details>
+
+<details>
+<summary>LC Office</summary>
+
+- StartRoomElevator:
+  - ElevatorSound:ElevatorOpen
+  - ElevatorSound:ElevatorClose
+    - Elevator gate sounds
+  - ElevatorSound:ElevatorUp
+  - ElevatorSound:ElevatorDown
+    - Elevator movement sounds
+  - ElevatorMusic:saferoom_refiltered
+  - ElevatorMusic:shop_refiltered
+  - ElevatorMusic:bossa_lullaby_refiltered
+   - [Looping] Elevator music
+   
+- ElevatorPanel:
+  - Audio:ButtonPress1_0
+
+- HaltContainer:
+  - Halt1Object:HaltAmbient
+  - Halt2Object:HaltAmbient
+  
+- (Null)
+  - HaltMusic:HaltMusic
+  - HaltMusic:HaltNoise1
+  - HaltMusic:HaltNoise2
+  - HaltMusic:HaltNoise3
+  - HaltMusic:HaltNoise4
+  - HaltMusic:HaltAttack
+
+- Audios:
+  - ShrimpAngerAudio:DogSprint
+    - Shrimp chasing player sound (!!!)
+  - ShrimpMainAudio:DogHowl
+    - Shrimp spotted player (!!!)
+  - ShrimpGrowlAudio:StomachGrowl
+  - ShrimpGrowlAudio:BigGrowl
+    - Shrimp getting angry at player 
+  - ShrimpGrowlAudio:DogRage
+    - (!!!)
+  - ShrimpMainAudio:Footstep1
+  - ShrimpMainAudio:Footstep2
+  - ShrimpMainAudio:Footstep3
+  - ShrimpMainAudio:Footstep4
+    - Footsteps
+
+- DoorMesh:
+  - DoorSound:DoorClose
+  - DoorSound:DoorOpen
+    - Sliding door sounds
 
 </details>
