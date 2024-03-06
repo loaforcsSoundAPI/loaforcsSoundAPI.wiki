@@ -2090,11 +2090,13 @@ Walker:
 
 - Sound:DoorSlam1
 - Sound:DoorSlam2
+  - Walker kick down doors
 - Sound:step1
 - Sound:step2
 - Sound:step3
 - Sound:step4
-- [Looping] Walker:glitch:glitch
+- Walker:glitch:glitch
+  - [Looping] Walker is nearby and being looked at
 
 Walker's stairs:
 
