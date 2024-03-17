@@ -105,7 +105,7 @@ The list structure goes as follows:
     - [GameObject Name]:[AudioSource Name]:[Sound Name]
       - [Explanation]
 
-Valid GameObjects: HangarShip(In Ship), Props(Outside), Audios(Applies to some Pickup sounds)
+Valid GameObjects: HangarShip(In Ship), Props(Outside), Audios(General), StorageCloset(Ship Cupboard)
 
 ------
 <details>
@@ -627,24 +627,6 @@ The list structure goes as follows:
 ### Living
 
 <details>
-<summary>Misc</summary>
-
-- DressGirlModel(Standing Still)/DressGirl(Moving)/MaskedPlayerEnemy/ComedyMask/TragedyMask:
-, used by: Little girl when manifests, Masks
-- LightFlicker
-  - Light flicker inside, used by: Little girl demanifest, pulling apparatus
-- Step1
-- Step2
-- Step3
-- Step4
-- Step5 (exclusive to spider)
-- Step6 (exclusive to spider)
-  - Footsteps for lizard, bracken, spider. 
-  - Bracken's footsteps can be placed in folder named "Flowerman,Flowerman(Clone)-AS" to separate. Spider and lizard cannot be separated atm and will share their footsteps, needs LCST & CS update.
-
-</details>
-
-<details>
 <summary>Baboon Hawk</summary>
 
 - BaboonHawkEnemy: (AggressionSFX = Baboon is hostile, CreatureVoice = Baboon isnt hostile)
@@ -841,7 +823,7 @@ The list structure goes as follows:
 <details>
 <summary>Little Girl</summary>
 
-- DressGirlModel: (When not moving)
+- DressGirlModel:
   - VoiceSFX:Breath1
   - VoiceSFX:Breath2
   - VoiceSFX:Breath3
@@ -857,7 +839,7 @@ The list structure goes as follows:
     - Laugh tracks
 
 - (Null)
-  - DressGirl: (When moving)
+  - DressGirl:
     - Breath1
     - Breath2
     - Breath3
@@ -1003,6 +985,9 @@ The list structure goes as follows:
     - Manticoil death
   - StunDoublewing
     - Hit by Zap gun
+	
+- metarig:
+  - FlappingAudio:DoublewingFlapConstant
 
 </details>
 
@@ -1560,8 +1545,8 @@ The list structure goes as follows:
   - Player XP level increasing sound
 - InsertLungDevice
   - Unused
-- Audios:MovementAudio:InsideShipCreak1
-- Audios:MovementAudio:InsideShipCreak2
+- SoundManager:AmbienceSource:InsideShipCreak1
+- SoundManager:AmbienceSource:InsideShipCreak2
   - Ship random sounds
 - Cube.005:SpeakerAudio:IntroCompanySpeech
   - Ship speaker alert when starting a new save file
@@ -1650,7 +1635,7 @@ The list structure goes as follows:
 	
 - Canvas:MenuManager:Menu1
   - [Looping] Main menu music
-- Audios:MovementAudio:MetalClank1
+- SoundManager:AmbienceSource:MetalClank1
   - Ambience when inside
 - Teleports:EntranceTeleportA/B/C/D: (A = Main entrance / B,C,D,E... = Fire exit)
   - MetalDoorShut1
@@ -1756,8 +1741,8 @@ The list structure goes as follows:
   - Unused
 - (Unknown!!!):Rain
   - [Looping] Rain
-- Audios:MovementAudio:Random1
-- Audios:MovementAudio:Random2
+- SoundManager:AmbienceSource:Random1
+- SoundManager:AmbienceSource:Random2
   - Ambience when inside
 - Audios:UIAudio:ReachedQuotaSFX
   - HUD alert quota reached
@@ -1777,14 +1762,14 @@ The list structure goes as follows:
 - Audios:MovementAudio:Rock4
 - Audios:MovementAudio:Rock5
   - Player footsteps
-- Audios:MovementAudio:RockCrumble1
-- Audios:MovementAudio:RockCrumble2
-- Audios:MovementAudio:RockCrumble3
-- Audios:MovementAudio:RockCrumble4
-- Audios:MovementAudio:RockCrumble5
+- SoundManager:AmbienceSource:RockCrumble1
+- SoundManager:AmbienceSource:RockCrumble2
+- SoundManager:AmbienceSource:RockCrumble3
+- SoundManager:AmbienceSource:RockCrumble4
+- SoundManager:AmbienceSource:RockCrumble5
   - Ambience when outside on sandy/rocky maps
-- Audios:MovementAudio:RockOutsideShip1
-- Audios:MovementAudio:RockOutsideShip2
+- SoundManager:AmbienceSource:RockOutsideShip1
+- SoundManager:AmbienceSource:RockOutsideShip2
   - Ambience inside ship
 	
 </details>
@@ -1794,9 +1779,9 @@ The list structure goes as follows:
 	
 - Audios:UIAudio:Scan
   - Player scan
-- Audios:MovementAudio:ScreamOutsideShip1
-- Audios:MovementAudio:ScreamOutsideShip2
-- Audios:MovementAudio:ScreamOutsideShip3
+- SoundManager:AmbienceSource:ScreamOutsideShip1
+- SoundManager:AmbienceSource:ScreamOutsideShip2
+- SoundManager:AmbienceSource:ScreamOutsideShip3
   - Ambience when outside
 - HornMesh:HornAudio:ShipAlarmHornConstant
   - [Looping] Ship loud horn 
@@ -1911,9 +1896,9 @@ The list structure goes as follows:
   - Ambience
 - Audios:UIAudio:SuckedIntoSpace
   - Ship ejection when failed to meet quota
-- (Unknown!!!):SuddenStep
-- (Unknown!!!):SuddenStep2
-  - Ambience plays in forest / inside!!!
+- SoundManager:AmbienceSource:SuddenStep
+- SoundManager:AmbienceSource:SuddenStep2
+  - Ambience plays outside
 	
 </details>
 
@@ -1990,7 +1975,7 @@ Stormy:StrikeAudio: / Stormy:StrikeAudioB:
   - HUD alert generic warning
 - WaterAmbience
   - [Looping] Water outside on moons
-- (Unknown!!!):Whistle
+- SoundManager:AmbienceSource:Whistle
   - Ambience when inside
 - Audio:Music1:WindOutside
   - [Looping] Ambience outside ship
@@ -2027,6 +2012,8 @@ Stormy:StrikeAudio: / Stormy:StrikeAudioB:
 <details>
 <summary>Diversity</summary>
 
+ Diversity changes Bracken's 'AngerVoice:Angered' to 'AngerVoiceAudio:Angered'
+----
 
 Ambience & Misc:
 
@@ -2206,8 +2193,8 @@ Items:
   - mimicSFX:mimicSFX
     - Sound when attacking
 	
-[Timing]
-doorSFX and mimicSFX play at the same time when Mimic is attacking, time your audio manually to sync up with animation
+doorSFX and mimicSFX play at the same time when Mimic is attacking, time your audio manually to sync with animation
+----
 
 doorSFX
 - Door fly open: 0ms
@@ -2256,7 +2243,7 @@ mimicSFX
   - ElevatorMusic:saferoom_refiltered
   - ElevatorMusic:shop_refiltered
   - ElevatorMusic:bossa_lullaby_refiltered
-   - [Looping] Elevator music
+    - [Looping] Elevator music
    
 - ElevatorPanel:
   - Audio:ButtonPress1_0
@@ -2293,5 +2280,274 @@ mimicSFX
   - DoorSound:DoorClose
   - DoorSound:DoorOpen
     - Sliding door sounds
+
+</details>
+
+<details>
+<summary>Lethal Things</summary>
+
+- Boomba:
+  - Idle:motor_whine
+    - [Looping] Constant active sound
+- (Null)
+  - Boomba:MineBeep
+    - Periodic beep
+  - Boomba:MineDetonate
+    - Explosion
+  - Boomba:MineTrigger
+    - Pre-explode
+  - Boomba:PressLandmine
+    - Stepped on
+
+- (Null)
+  - TeleporterTrap:PressLandmine
+    - Stepped on
+  - TeleporterTrap:ShipTeleporterBeam
+    - Target teleported
+- TeleporterTrap:
+  - Idle:motor_whine
+    - [Looping] Constant active sound
+  
+- Dingus: ((Maxwell))
+  - Music:creatura_music
+    - [Looping] weebl Stockmarket 
+  - FarAudio:riff
+    - Bad to the bone riff when picking up "fake" Maxwell
+  - Purr:purr
+    - [Looping] Maxwell purring
+  - FarAudio:meow_far-01
+  - FarAudio:meow_far-02
+  - FarAudio:meow_far-03
+- Music:
+  - MusicFar:creatura_music_far
+    - [Looping] weebl Stockmarket but far away
+- (Null)
+  - Dingus:meow1
+  - Dingus:meow2
+  - Dingus:meow3
+
+- CookieFumo:
+  - FarAudio:bingle
+  - FarAudio:buwah
+  - FarAudio:fish
+  - FarAudio:fitness
+  - FarAudio:glock
+  - FarAudio:gram
+  - FarAudio:head
+  - FarAudio:homeless
+  - FarAudio:hoo
+  - FarAudio:jfk
+  - FarAudio:snez
+  - FarAudio:typing
+  - FarAudio:penny
+  - FarAudio:weh
+  - FarAudio:princess
+    - Squeeze
+  - FarAudio:cookiescreamsanddies
+    - Throw
+  - FarAudio:munch
+    - occasionally plays when landing from a throw
+- (Null)
+  - CookieFumo:bingle
+  - CookieFumo:buwah
+  - CookieFumo:fish
+  - CookieFumo:fitness
+  - CookieFumo:glock
+  - CookieFumo:gram
+  - CookieFumo:head
+  - CookieFumo:homeless
+  - CookieFumo:hoo
+  - CookieFumo:jfk
+  - CookieFumo:snez
+  - CookieFumo:typing
+  - CookieFumo:penny
+  - CookieFumo:weh
+  - CookieFumo:princess
+    - Squeeze
+  - CookieFumo:cookiescreamsanddies
+    - Throw
+  - CookieFumo:munch
+    - occasionally plays when landing from a throw
+
+
+- (Null)
+  - ItemAudio:GrabShovel
+  - ToyHammer:ShovelReelUp
+  - ToyHammer:ShovelSwing
+  - ToyHammer:HitMetal
+  - ToyHammer:HitDirt
+  - ToyHammer:ToyHammerHit1
+  - ToyHammer:ToyHammerHit2
+  - ToyHammer:ToyHammerHit6
+  - ToyHammer:ToyHammerHit4
+  - ToyHammer:ToyHammerHit5
+  - ToyHammer:DropShovel
+  - RocketLauncher:rocket_fire
+    - Rocket launcher fire
+  - MissilePrefab:rocket_travel
+    - [Looping] Rocket launcher missile travel sound
+  - RocketLauncher:DropMetalObject2
+  - GremlinEnergy:Minecraft Drinking Sound Effect
+  - GremlinEnergy:DropMetalObject1
+
+- PingTool:
+  - FarAudio:pinger_on
+  - FarAudio:ping
+- (Null)
+  - PingTool:ping
+  - PingTool:pinger_on
+  - PingTool:DropMetalObject2
+
+- ExplosionEffect:
+  - Audio:MineDetonate
+    - Rocket launcher missile explosion
+
+
+- (Null)
+  - Flaregun:fire
+    - Shoot flare
+  - FlareProjectile:flareburn
+    - [Looping] Flare burning
+  - FlareProjectile:whistle
+    - Flare whistle after being shot
+  - Flaregun:NoAmmo
+    - No ammo left click
+  - Flaregun:DropMetalObject2
+    - Drop flaregun
+  - FlaregunAmmo:DropMetalObject2
+    - Drop flaregun ammo
+
+- Dart:hit
+  - Dart hit something
+
+</details>
+
+<details>
+<summary>Herobrine</summary>
+
+- (Null)
+  - FireAgent:fire
+    - Fire burning sound
+- FireAgent:
+  - Trigger:hit1
+  - Trigger:hit2
+  - Trigger:hit3
+    - Fire burn player
+
+- (Null)
+  - Herobrine:mcwhispers
+  - Herobrine:gravel2
+    - "Gravel" Walking sound (Outside)
+  - Herobrine:stone1
+  - Herobrine:stone2
+  - Herobrine:stone3
+  - Herobrine:stone4
+  - Herobrine:stone5
+  - Herobrine:stone6
+    - "Stone" Walking sound (Inside and in ship)
+
+- WarpEffectEnemy:
+  - WarpAudio:mc_warp
+    - Herobrine teleport / Herobrine teleport player
+
+- MCRagdollPrefab:
+  - DeathAudio:steve_death_1
+    - Herobrine kill player
+
+- Model:
+  - AudioSFX:cave10
+  - AudioSFX:cave11
+  - AudioSFX:cave12
+  - AudioSFX:cave13
+  - AudioSFX:cave15
+  - AudioSFX:cave16
+  - AudioSFX:cave18
+  - AudioSFX:cave19
+  - AudioSFX:cave2
+  - AudioSFX:cave3
+  - AudioSFX:cave8
+  - AudioSFX:cave9
+  - AudioSFX:voices2
+  - AudioSFX:voices3
+  - AudioSFX:voices4
+  - AudioSFX:voices5
+    - Player spotted herobrine
+  - AudioSFX:halloween-impact
+    - Rare jumpscare when spotting herobrine
+
+- (Null)
+  - RedstoneTorch:pop
+    - Pickup torch
+  - RedstoneTorch:wood4
+    - Drop Torch
+
+</details>
+
+<details>
+<summary>Pool Rooms</summary>
+
+- Door:
+  - DoorSound:slideDoorMove
+    - Inside sliding doors
+
+- (Null)
+  - LifeBuoy:DropPlasticLarge
+  - PoolBall:DropCardboardBox
+  - PoolNet:GrabCardboardBox
+  - PoolNet:DropPlastic2
+  - WetFloorSign:DropPlasticLarge
+  
+- Player:
+  - WaterBehavior:MoveThroughWater
+    - Player enter pool water
+- WaterBehavior:
+  - SplashSound:splash1
+  - SplashSound:splash2
+    - Footsteps while in pool water
+
+</details>
+
+<details>
+<summary>Peepers</summary>
+
+- PeeperPrefab:
+  - AttachSFX:PeeperAttach_Foley_SFX
+    - Attach to player
+  - FoostepSFX:runSFX
+    - Running towards player
+  - FoostepSFX:walkSFX
+    - Passive movement
+  - VoiceSFX:PeeperAlert_5_SFX
+  - VoiceSFX:PeeperAlert_6_SFX
+  - VoiceSFX:PeeperAlert_7_SFX
+  - VoiceSFX:PeeperAlert_8_SFX
+  - VoiceSFX:PeeperAlert_9_SFX
+    - Spotted player
+  - VoiceSFX:PeeperDie_1_SFX
+  - VoiceSFX:PeeperDie_2_SFX
+  - VoiceSFX:PeeperDie_3_SFX
+  - VoiceSFX:PeeperDie_4_SFX
+  - VoiceSFX:PeeperDie_6_SFX
+    - Death sound
+  - VoiceSFX:PeeperEject_2_SFX
+  - VoiceSFX:PeeperEject_3_SFX
+  - VoiceSFX:PeeperEject_4_SFX
+  - VoiceSFX:PeeperEject_5_SFX
+  - VoiceSFX:PeeperEject_6_SFX
+  - VoiceSFX:PeeperEject_7_SFX
+  - VoiceSFX:PeeperEject_8_SFX
+  - VoiceSFX:PeeperEject_9_SFX
+  - VoiceSFX:PeeperEject_11_SFX
+  - VoiceSFX:PeeperEject_12_SFX
+    - De-attach to player
+  - VoiceSFX:PeeperJumping_1_SFX
+  - VoiceSFX:PeeperJumping_2_SFX
+  - VoiceSFX:PeeperJumping_3_SFX
+  - VoiceSFX:PeeperJumping_4_SFX
+  - VoiceSFX:PeeperJumping_5_SFX
+  - VoiceSFX:PeeperJumping_6_SFX
+  - VoiceSFX:PeeperJumping_8_SFX
+  - VoiceSFX:PeeperJumping_10_SFX
+    - Jump towards player
 
 </details>
