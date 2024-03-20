@@ -732,9 +732,9 @@ The list structure goes as follows:
   - VoiceSFX:SpringWobble2
     - Stop moving when observed by player
 - PlayerRagdollSpring Variant:
-  - KillPlayerSpring
+  - ExplodeHeadSFX:KillPlayerSpring
     - Player death: Killed by Coilhead
-  - ExplodeHeadSecondarySFX
+  - ExplodeHeadSFX2:ExplodeHeadSecondarySFX
     - Secondary sound after being killed
 
 </details>
@@ -2010,7 +2010,7 @@ Stormy:StrikeAudio: / Stormy:StrikeAudioB:
 # Other mods
 
 <details>
-<summary>Diversity</summary>
+<summary>Diversity - 2.0.3</summary>
 
  Diversity changes Bracken's 'AngerVoice:Angered' to 'AngerVoiceAudio:Angered'
 ----
@@ -2131,7 +2131,7 @@ Provided by IntegrityChaos <1093317421714116750>
 </details>
 
 <details>
-<summary>Facility Meltdown</summary>
+<summary>Facility Meltdown - 2.4.7</summary>
 
 
 During Meltdown:
@@ -2156,7 +2156,7 @@ Items:
 </details>
 
 <details>
-<summary>Needy Cats</summary>
+<summary>Needy Cats - 1.2.1</summary>
 
 - (Null)
   - ItemAudio:
@@ -2181,7 +2181,7 @@ Items:
 </details>
 
 <details>
-<summary>Mimics</summary>
+<summary>Mimics - 2.4.1</summary>
 
 - MimicDoor:
   - growlSFX:growlSFX
@@ -2211,7 +2211,7 @@ mimicSFX
 </details>
 
 <details>
-<summary>Rolling Giant</summary>
+<summary>Rolling Giant - 2.5.2</summary>
 
 - PlayerRagdollRollingGiant Variant:
   - ExplodeHeadSFX:KillPlayerSpring
@@ -2231,7 +2231,7 @@ mimicSFX
 </details>
 
 <details>
-<summary>LC Office</summary>
+<summary>LC Office - 1.1.17</summary>
 
 - StartRoomElevator:
   - ElevatorSound:ElevatorOpen
@@ -2284,7 +2284,9 @@ mimicSFX
 </details>
 
 <details>
-<summary>Lethal Things</summary>
+<summary>Lethal Things - 0.9.4</summary>
+
+Does not include everything!!!
 
 - Boomba:
   - Idle:motor_whine
@@ -2423,7 +2425,7 @@ mimicSFX
 </details>
 
 <details>
-<summary>Herobrine</summary>
+<summary>Herobrine - 1.3.1</summary>
 
 - (Null)
   - FireAgent:fire
@@ -2484,7 +2486,7 @@ mimicSFX
 </details>
 
 <details>
-<summary>Pool Rooms</summary>
+<summary>Pool Rooms - 1.1.18</summary>
 
 - Door:
   - DoorSound:slideDoorMove
@@ -2508,7 +2510,7 @@ mimicSFX
 </details>
 
 <details>
-<summary>Peepers</summary>
+<summary>Peepers - 0.9.6</summary>
 
 - PeeperPrefab:
   - AttachSFX:PeeperAttach_Foley_SFX
@@ -2549,5 +2551,123 @@ mimicSFX
   - VoiceSFX:PeeperJumping_8_SFX
   - VoiceSFX:PeeperJumping_10_SFX
     - Jump towards player
+
+</details>
+
+<details>
+<summary>Haunted Harpist - 1.2.9</summary>
+
+- (Null)
+  - Harp:HarpMusic1
+  - Harp:HarpMusic2
+  - Harp:HarpMusic3
+    - [Looping] Used by harp ghost and harp scrap
+  - ItemAudio:HarpPickupNoise
+    - Pick up harp
+
+- HarpGhost:
+  - CreatureVoice:damage1
+  - CreatureVoice:damage2
+  - CreatureVoice:damage3
+    - Ghost take damage
+  - CreatureVoice:die3
+    - Ghost die
+  - CreatureVoice:laugh1
+  - CreatureVoice:laugh2
+  - CreatureVoice:laugh3
+    - Ghost hit player
+  - CreatureVoice:random_upset1
+  - CreatureVoice:random_upset2
+  - CreatureVoice:random_upset3
+    - Ghost angered from excess loud noises
+
+</details>
+
+<details>
+<summary>Football - 1.1.2</summary>
+
+- (Null)
+  - FootballPref:plok
+    - New prompt begin ding
+  - FootballPref:rightanswer
+    - Correct response ding
+  - FootballPref:wrong
+    - Incorrect response ding
+  - FootballPref:squeaky-toy_1
+  - FootballPref:squeaky-toy_2
+  - FootballPref:squeaky-toy_3
+  - FootballPref:squeaky-toy_4
+  - FootballPref:squeaky-toy_5
+  - FootballPref:squeaky-toy_6
+    - Footsteps
+
+- FootballPref:
+  - AudioVoice:action-crouch
+  - AudioVoice:action-dance
+  - AudioVoice:action-dont_move
+  - AudioVoice:action-dont_speak
+  - AudioVoice:action-dont_stop_moving_1
+  - AudioVoice:action-dont_stop_moving_2
+  - AudioVoice:action-hit_player
+  - AudioVoice:action-jump
+  - AudioVoice:action-kill_player
+  - AudioVoice:action-look_up
+  - AudioVoice:action-point
+  - AudioVoice:action-pull_lever
+  - AudioVoice:action-spin
+    - Prompt voicelines
+  - AudioVoice:end_l-01
+  - AudioVoice:end_l-02
+  - AudioVoice:end_l-03
+    - Finished simon says voicelines
+  - AudioVoice:end_w-01
+  - AudioVoice:end_w-02
+  - AudioVoice:end_w-03
+  - AudioVoice:end_w-04
+    - Failed simon says voicelines
+  - AudioVoice:fake-01
+  - AudioVoice:fake-02
+  - AudioVoice:fake-03
+  - AudioVoice:fake-04
+  - AudioVoice:fake-05
+    - Not simon says voicelines
+  - AudioVoice:giggle-01
+  - AudioVoice:giggle-02
+  - AudioVoice:giggle-03
+  - AudioVoice:giggle-04
+  - AudioVoice:giggle-05
+    - Short laugh when manifesting / before demanifesting 
+  - AudioVoice:intro-01
+  - AudioVoice:intro-02
+  - AudioVoice:intro-03
+  - AudioVoice:intro-04
+  - AudioVoice:intro-05
+    - Simon says voicelines
+  - AudioVoice:start-01
+    - First time playing simon says (Let's play a game of simon says!)
+  - AudioVoice:start-02
+    - Countdown to beginning simon says (Are you ready? Get set. Go!)
+
+- FootballPref:
+  - PlayerFollower:Shirobon - Opia_loop
+  - PlayerFollower:Shirobon - On The Run_loop
+  - PlayerFollower:Shirobon - Shibuya_loop
+  - PlayerFollower:Shirobon - This Love_loop
+  - PlayerFollower:Shirobon - Fight For You_loop
+  - PlayerFollower:Shirobon - Pure_loop
+  - PlayerFollower:Shirobon - My First LSDJ_loop
+  - PlayerFollower:Shirobon - Chiptuna_loop
+  - PlayerFollower:FLIPPENDO - Love Is Insecurable REMIX_loop
+  - PlayerFollower:KENTENSHI - paranoia_loop
+  - PlayerFollower:Lunar Synthetic - Vex_loop
+  - PlayerFollower:Kittenji - LSDJ Shop_loop
+  - PlayerFollower:Lethal Company - Jester Song
+    - [Looping] "Dont stop moving" Prompt music
+
+- PlayerRagdollHeadBurst Variant:
+  - ExplodeHeadSFX2:ExplodeHeadSecondarySFX
+    - Player death secondary sound
+  - ExplodeHeadSFX:ExplodeHead
+    - Player death: Killed by Football (Also used by Little Girl)
 
 </details>
