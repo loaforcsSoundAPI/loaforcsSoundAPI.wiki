@@ -2012,8 +2012,7 @@ Stormy:StrikeAudio: / Stormy:StrikeAudioB:
 <details>
 <summary>Diversity - 2.0.3</summary>
 
- Diversity changes Bracken's 'AngerVoice:Angered' to 'AngerVoiceAudio:Angered'
-----
+***Diversity changes Bracken's 'AngerVoice:Angered' to 'AngerVoiceAudio:Angered'***
 
 Ambience & Misc:
 
@@ -2193,8 +2192,7 @@ Items:
   - mimicSFX:mimicSFX
     - Sound when attacking
 	
-doorSFX and mimicSFX play at the same time when Mimic is attacking, time your audio manually to sync with animation
-----
+***doorSFX and mimicSFX play at the same time when Mimic is attacking, time your audio manually to sync with animation***
 
 doorSFX
 - Door fly open: 0ms
@@ -2286,7 +2284,7 @@ mimicSFX
 <details>
 <summary>Lethal Things - 0.9.4</summary>
 
-Does not include everything!!!
+***Does not include everything(!!!)***
 
 - Boomba:
   - Idle:motor_whine
