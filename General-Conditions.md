@@ -18,6 +18,7 @@ Check if a boolean is false.
     "config": "EnabledSounds:Menu",
     "value": false
 }
+```
 Check if a string matches
 ```
 "condition": {
