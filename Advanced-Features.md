@@ -75,7 +75,7 @@ For our example we can have the range operator `"0..50"`. This means for any val
 
 ### Example
 The following example means that the condition will only return true if the player's health is equal to or greater than 50.
-``json
+```json
 "condition": {
     "type": "LethalCompany:player_health",
     "value": "50.."
