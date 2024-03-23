@@ -72,3 +72,12 @@ For our example we can have the range operator `"0..50"`. This means for any val
 - `"5.."` returns true if the input is equal to or greater than 5
 - `"5..15"` returns true if the input is equal to or greater than 5 **AND** equal to or less than 15.
 - `"..15"` returns true if the input is equal to or less than 15.
+
+### Example
+The following example means that the condition will only return true if the player's health is equal to or greater than 50.
+``json
+"condition": {
+    "type": "player_health",
+    "value": "50.."
+}
+```
