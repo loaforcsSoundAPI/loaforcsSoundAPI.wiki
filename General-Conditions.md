@@ -3,7 +3,6 @@ General Conditions are ones that work on all versions of loaforcsSoundAPI and ar
 ## `config`
 The config condition maps to the `config` section in your `sound_pack.json`. For more info there is a tutorial [here](https://github.com/LoafOrc/loaforcsSoundAPI/wiki/Advanced-Features#creating-custom-config) for a basic config.
 
-### Examples:
 Simply check if a boolean is true.
 ```
 "condition": {
