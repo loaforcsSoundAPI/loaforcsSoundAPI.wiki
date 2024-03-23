@@ -27,3 +27,63 @@ Check if a string matches
     "value": "VariationA"
 }
 ```
+
+## `and`
+Every condition under `conditions` needs to return true for the `and` condition to return true.
+```
+"condition": {
+    "type": "and",
+    "conditions": [ 
+        {
+            "type": "PlayerHealth",
+            "value": "..25"
+        },
+        {
+            "type": "Config",
+            "value": "EnabledSounds:LowHealthMusic"
+        }
+    ]
+}
+```
+
+## `or`
+Like `and` but if anything returns true, `or` returns true.
+```
+"condition": {
+    "type": "or",
+    "conditions": [ 
+        {
+            "type": "PlayerHealth",
+            "value": "..25"
+        },
+        {
+            "type": "Config",
+            "value": "Sounds:AlwaysPlayerLowHealthMusic"
+        }
+    ]
+}
+```
+
+## `not`
+If the `condition` returns false, not returns true and vice verse.
+```
+"condition": {
+    "type": "not",
+    "condition": [ 
+        {
+            "type": "PlayerLocationType",
+            "value": "on_ship"
+        }
+    ]
+}
+```
+Plays everywhere *but* the ship.
+
+## `mod_installed`
+Checks if a specific mod guid is installed.
+```
+"condition": {
+    "type": "mod_installed",
+    "value": "me.loaforc.facilitymeltdown"
+}
+```
