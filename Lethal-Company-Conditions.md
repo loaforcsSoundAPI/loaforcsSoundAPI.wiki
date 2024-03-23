@@ -4,7 +4,7 @@ These conditions are specific to Lethal Company. A lot of these will be magic va
 Gets the current dungeon name.
 ```json
 "condition": {
-    "type": "dungeon_name",
+    "type": "LethalCompany:dungeon_name",
     "value": "Level1Flow"
 }
 ```
@@ -15,7 +15,7 @@ Gets the current moon name.
 > LLL may change certain names of LE moons, you may need to use an `or` condition as well to target both.
 ```json
 "condition": {
-    "type": "moon_name",
+    "type": "LethalCompany:moon_name",
     "value": "AssuranceLevel"
 }
 ```
@@ -24,7 +24,7 @@ Gets the current moon name.
 Gets the local player's health. You can use a [range operator](https://github.com/LoafOrc/loaforcsSoundAPI/wiki/Advanced-Features#the-range-operator) here to select ranges of values.
 ```json
 "condition": {
-    "type": "player_health",
+    "type": "LethalCompany:player_health",
     "value": "50.."
 }
 ```
@@ -37,7 +37,7 @@ Gets the type of area the player is in. Values are:
 - `inside`, Player is inside the facility
 ```json
 "condition": {
-    "type": "player_location",
+    "type": "LethalCompany:player_location",
     "value": "on_ship"
 }
 ```
@@ -50,7 +50,7 @@ Gets about the time of day. Values are:
 - `midnight`
 ```json
 "condition": {
-    "type": "time_of_day",
+    "type": "LethalCompany:time_of_day",
     "value": "sundown"
 }
 ```
