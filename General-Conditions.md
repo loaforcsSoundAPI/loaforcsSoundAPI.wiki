@@ -69,12 +69,10 @@ If the `condition` returns false, not returns true and vice verse.
 ```
 "condition": {
     "type": "not",
-    "condition": [ 
-        {
-            "type": "PlayerLocationType",
-            "value": "on_ship"
-        }
-    ]
+    "condition": {
+        "type": "PlayerLocationType",
+        "value": "on_ship"
+    }
 }
 ```
 Plays everywhere *but* the ship.
