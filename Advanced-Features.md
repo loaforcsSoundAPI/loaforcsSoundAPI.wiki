@@ -59,3 +59,16 @@ Here we replace `AmbienceSource:Random1` and `AmbienceSource:Random2` with the s
 }
 ```
 Now both `AmbienceSource:Random1` and `AmbienceSource:Random2` will match to this sound replacement.
+
+## The range operator
+Some conditions provide a number value. If we wanted to select a range of values, lets say from 0 to 50, without the range operator we would need to do an `or` condition with 50 different entries (not to mention if it isn't just whole numbers!). That's obviously dumb, and instead we use the range operator.
+> [!IMPORTANT]
+> Because of the current implementation, `5` is not valid. Only `"5"` is.
+> This will be fixed in a later release.
+
+For our example we can have the range operator `"0..50"`. This means for any value equal to or greater than 0 **AND** equal to or less than 50 will match. This is much more readable and more efficient. There are 4 different types of range operators:
+
+- `"5"` only returns true if the input is exactly 5.
+- `"5.."` returns true if the input is equal to or greater than 5
+- `"5..15"` returns true if the input is equal to or greater than 5 **AND** equal to or less than 15.
+- `"..15"` returns true if the input is equal to or less than 15.
