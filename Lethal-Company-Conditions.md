@@ -21,7 +21,7 @@ Gets the current moon name.
 ```
 
 ## `player_health`
-Gets the local player's health. You can use a range operator here to select ranges of values.
+Gets the local player's health. You can use a [range operator](https://github.com/LoafOrc/loaforcsSoundAPI/wiki/Advanced-Features#the-range-operator) here to select ranges of values.
 ```json
 "condition": {
     "type": "player_health",
