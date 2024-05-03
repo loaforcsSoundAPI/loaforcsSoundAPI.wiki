@@ -37,6 +37,54 @@
 
 ## Misc
 
+<details>
+<summary>V50 Intro</summary>
+
+- ColdOpen1AnimContainer:
+  - AirUnitAudio:AirConditioner
+    - [Looping] 
+  - AirUnitAudioSwitchOff:AirConditionerSwitch
+    - Turn off
+  - WarAudio:BackgroundAmbience
+    - Intro constantly in the background
+  - DoorOpenSFX:WindyDoorOpen
+    - Intro door behind you opening
+
+- Blast1: (First stage of intro)
+  - OutsideAudio:Blast1
+    - Background explosions
+  - AroundEarsAudio:Quake1
+    - Close room vibrations
+  - AroundEarsAudio:Rumble2Global
+    - Far room vibrations
+
+- Rumble2: (Second stage of intro)
+  - OutsideAudio:Blast2
+    - Background explosions
+  - AroundEarsAudio:Quake1
+    - Close room vibrations
+  - AroundEarsAudio:Rumble2Global
+    - Far room vibrations
+  - OutsideAudio:Rumble2Local
+    - Far room vibrations
+
+- Rumble3: (Third stage of intro)
+  - AroundEarsAudio:Quake1
+    - Close room vibrations
+  - AroundEarsAudio:Rumble2Global
+    - Far room vibrations
+  - OutsideAudio:RumbleDesk
+    - Desk shaking
+
+- FireAlarm: (Second stage of intro)
+  - InRoomAudioCenter:CloseFireAlarm
+  - OutsideAudio:DistantFireAlarm
+
+- NormalOfficeSounds: (Second stage of intro)
+  - OutsideAudio:NormalOfficeSounds
+	
+</details>
+
 - Ship lightswitch
   - LightSwitchContainer:LightSwitch:FlashlightClickMini
   - LightSwitchContainer:LightSwitch:FlashlightClickMini2
@@ -229,6 +277,13 @@ Valid GameObjects: HangarShip(In Ship), Props(Outside), Audios(General), Storage
     - ItemAudio:ShovelPickUp
   - Drop
     - Dustpan:DropPlastic2
+- Easter egg
+  - Pickup
+    - ItemAudio:EasterEggHitGround
+  - Drop
+    - EasterEgg:EasterEggHitGround2
+  - Explode
+    - EasterEgg:ItemSFX:EasterEggPop
 - Egg beater
   - Pickup
     - ItemAudio:ShovelPickUp
@@ -286,6 +341,18 @@ Valid GameObjects: HangarShip(In Ship), Props(Outside), Audios(General), Storage
     - Key:PocketKey
   - Equip
     - Key:GrabKey
+- Knife
+  - Pickup
+    - ItemAudio:GrabKnife
+  - Drop
+    - KnifeItem:DropKnife
+  - Stab
+    - KnifeItem:KnifeAudio:KnifeStab
+	- KnifeItem:KnifeAudio:KnifeStab2
+  - Swing
+    - KnifeItem:KnifeAudio:SwingKnife
+    - KnifeItem:KnifeAudio:SwingKnife2
+    - KnifeItem:KnifeAudio:SwingKnife3
 - Large axle
   - Pickup
     - ItemAudio:ShovelPickUp
@@ -661,6 +728,48 @@ The list structure goes as follows:
 </details>
 
 <details>
+<summary>Butler</summary>
+
+- ButlerEnemy:
+  - PopAudio:BalloonPop
+    - Explode
+  - PopAudioFar:BalloonPopReverb
+    - Explode reverb
+  - CreatureSFX:BroomSweep1
+  - CreatureSFX:BroomSweep2
+  - CreatureSFX:BroomSweep3
+  - CreatureSFX:BroomSweep4
+    - Sweeping with broom
+  - PopAudio:ButlerBlowUp
+    - Pre-explode enlarge
+  - Buzzing:ButlerBuzzingAmbience
+    - [Looping] 
+  - Ambience:ButlerIdleAmbience
+    - [Looping] 
+  - CreatureSFX:ButlerStab1
+    - Stab player
+  - CreatureSFX:ButlerStep1
+  - CreatureSFX:ButlerStep2
+  - CreatureSFX:ButlerStep3
+  - CreatureSFX:ButlerStep4
+  - CreatureSFX:ButlerStep5
+    - Footsteps
+  - CreatureSFX:ButlerSuitRustle
+    - Pull out/Put back broom 
+  - CreatureSFX:ButlerUntuckKnifeSFX
+    - Pull out knife
+
+- (Null):
+  - Ambience2:ButlerMurderTheme
+    - [Looping] 
+
+- ButlerBees:
+  - AngrySFX:ButlerBeeSwarm
+    - [Looping] Swarm that spawns after butler explodes
+
+</details>
+
+<details>
 <summary>Bees</summary>
 
 - RedLocustBees:
@@ -779,17 +888,21 @@ The list structure goes as follows:
   - VoiceSFX:DeathShriek
     - Snare flea death
   - CentipedeModel:monsterNoise (lowercase is not a mistake)
-    - Begin falling from ceiling
+    - (!!!)
   - CentipedeModel:monsterNoise2 (lowercase is not a mistake)
     - Attach to ceiling
   - VoiceSFX:Shriek1
+  - VoiceSFX:Shriek2
+    - Take damage
+  - CentipedeModel:Shriek1
   - CentipedeModel:Shriek2
+    - Fall onto ground from ceiling
     - Take damage
   - CentipedeModel:SlamGround
     - Hit ground after falling
 - CentipedeModel
   - VoiceSFX:monsterNoiseB (lowercase is not a mistake)
-    - Begin falling from ceiling*
+    - Begin falling from ceiling
 - MeatyHit
   - Unknown!!!
 
@@ -816,6 +929,13 @@ The list structure goes as follows:
     - Hit by Zap gun
   - CloseWideSFX:Roar
     - Pick up player
+  - BurningSFX:ForestGiantBurn
+    - On fire
+
+- (Unknown!!!):
+  - (Unknown!!!):ForestGiantDie - unused? (!!!)
+  - (Unknown!!!):ForestGiantFall - unused? (!!!)
+
 
 </details>
 
@@ -882,8 +1002,6 @@ The list structure goes as follows:
 <summary>Hoarder Bug</summary>
 
 - (Null)
-  - HoarderBug:Angry
-    - [Looping] Hostility noise
   - HoarderBug:BugWalk1
   - HoarderBug:BugWalk2
   - HoarderBug:BugWalk3
@@ -893,11 +1011,13 @@ The list structure goes as follows:
     - [Looping] Using wings when hostile
 	
 - AnimContainer:
+  - Voice:Angry
+    - [Looping] Hostility noise
   - Voice:Chitter1
   - Voice:Chitter2
   - Voice:Chitter3
     - See Player
-  - Voice:AngryScreech1
+  - Voice:AngryScreech
   - Voice:AngryScreech2
     - Hostility noise
 
@@ -929,6 +1049,68 @@ The list structure goes as follows:
   - SFXAudio:TurnCrank2
   - SFXAudio:TurnCrank3
     - Windup cranking
+
+</details>
+
+
+<details>
+<summary>Old Bird</summary>
+
+- metarig:
+  - 3DLradAudio:LRADAlarm3
+    - [Looping] Hostility noise
+  - 3DLradAudio2:LradBrainwashingSignal1
+  - 3DLradAudio2:LradBrainwashingSignal4
+  - 3DLradAudio2:LradBrainwashingSignal6
+  - 3DLradAudio2:LradBrainwashingSignal7
+  - 3DLradAudio2:LradBrainwashingSignal8
+  - 3DLradAudio2:ToWar
+  - 3DLradAudio2:robotTune
+    - Randomly swaps between when hostile
+  - VoiceSFX:NeonLightFlicker
+    - Spotlight turn on when activating
+  - EngineSFX:RadMechAmbientSFX
+    - [Looping] Constant sound when active
+  - CreatureSFX:RadMechStomp1
+  - CreatureSFX:RadMechStomp2
+  - CreatureSFX:RadMechStomp3
+  - CreatureSFX:RadMechStomp4
+    - Footsteps
+  - CreatureSFX:RadMechWake
+    - Startup activation
+  - CreatureSFX:ShotgunBlast
+
+- RadMechEnemy:  
+  - ExplosionAudio:MissileExplosion
+  - ExplosionAudio:MissileExplosion2
+    - Missile explosion
+  - ChargeForwardSFX:ChargeForward
+    - Leg thrusters active
+
+- ColdOpen1AnimContainer:
+  - AirUnitAudioSwitchOff:AirConditionerSwitch
+    - Spotlight turn off
+
+- LeftLowerArm:
+  - BlowtorchAudio:Flamethrower
+    - Burning player
+
+- FireContainer:
+  - ThrusterCloseAudio:MissileFly
+    - [Looping] Missile flying
+
+- LeftLegFireContainer:
+  - ThrusterFarAudio:FlyingFar
+    - [Looping] Flying high up
+
+- Torso:
+  - SpotlightOnAudio:SpotlightOn
+    - Spotlight turn on when searching for player
+
+- LargeExplosionEffect:
+  - InitialBlast:StartChargeForward
+    - Leg thrusters turn on
+
 
 </details>
 
@@ -1005,7 +1187,64 @@ The list structure goes as follows:
   - VoiceSFX:MaskLaugh1
   - VoiceSFX:MaskLaugh2
   - VoiceSFX:MaskLaugh3
+  - VoiceSFX:Laugh1
     - Laugh tracks
+
+- MaskedPlayerEnemy:
+  - MovementSFX:Aluminum1
+  - MovementSFX:Aluminum2
+  - MovementSFX:Aluminum3
+  - MovementSFX:Aluminum4
+  - MovementSFX:Carpet1
+  - MovementSFX:Carpet2
+  - MovementSFX:Carpet3
+  - MovementSFX:Carpet4
+  - MovementSFX:Concrete1
+  - MovementSFX:Concrete2
+  - MovementSFX:Concrete3
+  - MovementSFX:Concrete4
+  - MovementSFX:Grass1
+  - MovementSFX:Grass2
+  - MovementSFX:Grass3
+  - MovementSFX:Grass4
+  - MovementSFX:Gravel1
+  - MovementSFX:Gravel2
+  - MovementSFX:Gravel3
+  - MovementSFX:Gravel4
+  - MovementSFX:Gravel1Wet
+  - MovementSFX:Gravel2Wet
+  - MovementSFX:Gravel3Wet
+  - MovementSFX:Gravel4Wet
+  - MovementSFX:MetalWalk
+  - MovementSFX:MetalWalk2
+  - MovementSFX:MetalWalk3
+  - MovementSFX:MetalWalk4
+  - MovementSFX:Rock1
+  - MovementSFX:Rock2
+  - MovementSFX:Rock3
+  - MovementSFX:Rock4
+  - MovementSFX:Rock5
+  - MovementSFX:Snow1
+  - MovementSFX:Snow2
+  - MovementSFX:Snow3
+  - MovementSFX:Snow4
+  - MovementSFX:Tile1
+  - MovementSFX:Tile2
+  - MovementSFX:Tile3
+  - MovementSFX:Tile4
+  - MovementSFX:Tile5
+  - MovementSFX:WoodB1
+  - MovementSFX:WoodB2
+  - MovementSFX:WoodB3
+  - MovementSFX:WoodB4
+  - MovementSFX:WoodB5
+  - MovementSFX:WoodB6
+  - MovementSFX:WoodB7
+  - MovementSFX:WoodStep1
+  - MovementSFX:WoodStep2
+  - MovementSFX:WoodStep3
+  - MovementSFX:WoodStep4
+    - Footsteps
 
 </details>
 
@@ -1046,6 +1285,9 @@ The list structure goes as follows:
   - TurnBodySFX:StopTurning2
   - TurnBodySFX:StopTurning3
     - Stop turning when scanning area
+	
+- (Null):
+  - VentEntrance:NutcrackerVentCrawl
 
 </details>
 
@@ -1154,6 +1396,32 @@ The list structure goes as follows:
 
 </details>
 
+
+<details>
+<summary>Tulip Snake</summary>
+
+- FlowerSnakeEnemy:
+  - CreatureVoice:Chuckle1
+  - CreatureVoice:Chuckle3
+  - CreatureVoice:Chuckle4
+  - CreatureVoice:Chuckle5
+    - Vocalisation
+  - SnakeFlap:FlapWings
+  - SnakeFlap:FlapWings2
+    - Wing flapping
+  - SnakeFlap:FlowerSnakeScurry
+    - [Looping] Footsteps
+  - CreatureVoice:Leap1
+  - CreatureVoice:Leap2
+  - CreatureVoice:Leap3
+    - Launch towards player
+
+- SoundManager:
+  - Misc2D:ClingToPlayer
+    - Attach onto player
+
+</details>
+
 ### Machinery
 
 <details>
@@ -1198,6 +1466,27 @@ The list structure goes as follows:
 
 </details>
 
+
+<details>
+<summary>Spike Trap</summary>
+
+- SpikeSlamBodyStickyPoint:
+  - CrushAudio:CrushGore
+    - Player death: Killed by spike trap
+  - CrushAudio:ExplodeHeadSecondarySFX
+    - Secondary sound after being killed
+  
+- AnimContainer:
+  - SpikeAudio:SpikeRoofSlam
+    - Spike trap slam ground
+  
+- SpikeRoofTrapHazard:
+  - CreakingSFX:SpikeRoofTrapCreak
+    - [Looping] Warning sound when standing under spike trap
+
+</details>
+
+
 ## Other
 
 The list structure goes as follows:
@@ -1223,9 +1512,12 @@ The list structure goes as follows:
 - Audios:MovementAudio:Aluminum3
 - Audios:MovementAudio:Aluminum4
   - Player footstep sounds (eg. within ship)
-- AmbientMusic1
-- AmbientMusic2
-- AmbientMusic3
+- HighAndLowAltitudeBG:HighAudio:ArtificeDaytimeAmbience
+- SoundManager:OutsideMusic:AmbientMusic1
+- SoundManager:OutsideMusic:AmbientMusic2
+- SoundManager:OutsideMusic:AmbientMusic3
+- SoundManager:OutsideMusic:AmbientMusic4
+- SoundManager:OutsideMusic:AmbientMusic5
   - Random music stingers while outside
 - Audios:DeskAudio:AngerAtDesk
 - Audios:DeskAudio:AngerAtDesk2
@@ -1261,6 +1553,8 @@ The list structure goes as follows:
 - WebHangerPhysics:BodyCollision2
 - WebHangerPhysics:BodyCollision3
   - Placing dead body at Company selling desk
+- AnimContainer:Audio:Boombox6QuestionMark
+  - [Looping] Discoball
 - (Null):InitSceneScript:BootUp
 - Canvas:MenuManager:BootUp2
   - Starting game loading screen
@@ -1280,10 +1574,15 @@ The list structure goes as follows:
 - UnderwaterAudio:BreathingUnderwater
   - Plays constantly when player is underwater
 - AnimContainer:BridgeAudio:BridgeCollapseV2
+  - Large bridge collapse
+- DangerousBridge:Trigger:BridgeCollapse3
+  - Adamance small bridge collapse
+- DangerousBridge:Trigger:BridgeCreakHeavy2
+  - Adamance small bridge creaks
 - AnimContainer:BridgeAudio:BridgeCreak1
 - AnimContainer:BridgeAudio:BridgeCreak2
 - AnimContainer:BridgeAudio:BridgeCreak3
-  - Vow bridge sounds
+  - Large bridge creaks
 - SoundManager:AmbienceSource:BumpOutsideShip1
 - SoundManager:AmbienceSource:BumpOutsideShip2
 - SoundManager:AmbienceSource:BumpOutsideShip3
@@ -1293,6 +1592,8 @@ The list structure goes as follows:
 - SoundManager:AmbienceSource:BushRustle1
 - SoundManager:AmbienceSource:BushRustle2
   - Ambient sounds when in forest environment
+- Audios:MovementAudio:BunnyHop
+  - Special jump audio when bunny suit equipped
 - PlayerSettingsObject:Button1
   - UI sound - sliders
 - Canvas:MenuManager:Button2
@@ -1397,7 +1698,9 @@ The list structure goes as follows:
   - [Looping] Player XP level lowering sound
 - SoundManager:AmbienceSourceNonDiagetic:DeepBass
   - Ambience when inside
-- BodyAudio:DieFromFallDamageSFX1DieFromFallDamageSFX1
+- tree.003_LOD0:CricketAudio:DesertCricket
+  - Outside ambience
+- Spine.002:BodyAudio:DieFromFallDamageSFX1
   - Player death: Killed by fall damage or ladder
 - DocileLocustBees:ConstantSFX:DocileLocustBees
   - [Looping] Roaming locust ambience
@@ -1426,6 +1729,8 @@ The list structure goes as follows:
   - Ringing after flashbang/explosion/firing shotgun
 - EclipseMusic:EclipseAmbience
   - Outside background ambience when on eclipsed moon
+- HighAndLowAltitudeBG:LowAudio:EmbrionAmbience
+  - Outside background ambience when on embrion
 - TerminalAudio:EnterTerminal
   - Use ship terminal
 - TerminalAudio:ExitTerminal
@@ -1460,10 +1765,16 @@ The list structure goes as follows:
 <summary>G</summary>
 	
 - GarageDoorSlam
-- GarageDoorSlide1
+- Cutscenes:Cube:GarageDoorSlide1
 - Cutscenes:Cube:GarageDoorSlide2
-- GarageDoorSlide3
+- Cutscenes:Cube:GarageDoorSlide3
   - Movement of gate outside Experimentation main exit
+- GarageDoorsContainer:GarageDoorContainer:GarageDoorMove
+  - Artifice garage door movement
+- GarageDoorsContainer:GarageDoorContainer:GarageDoorShut
+  - Artifice garage door start moving
+- GarageDoorsContainer:GarageDoorContainer:GarageDoorShut2
+  - Artifice garage door stop moving
 - SoundManager:AmbienceSourceNonDiagetic:GhostlySynth
 - SoundManager:AmbienceSourceNonDiagetic:GhostlySynth2
   - Ambience when inside
@@ -1708,6 +2019,10 @@ The list structure goes as follows:
   - [Looping] Steam flowing
 - SteamValve:PipeValveTwist
   - Twist steam pipe valve
+- SoundManager:AmbienceSource:PipeNoise1
+- SoundManager:AmbienceSource:PipeNoise2
+- SoundManager:AmbienceSource:PipeNoise3
+  - Ambient when inside
 - WelcomeMatContainer:Cube:PlaceRug
   - Ship decor rug place
 - PlushiePJManContainer:
@@ -1911,7 +2226,7 @@ The list structure goes as follows:
 - Audios:DeskAudio:TakeItems2
 - Audios:DeskAudio:TakeItems3
   - Company sell desk retrieve items with hook
-- Player:TalkingUnderwaterBubbles
+- Audios:UnderwaterBubblesAudio:TalkingUnderwaterBubbles
   - [Looping] Player talking while underwater
 - Audios:DeskAudio:TentaclesAttack
   - Tentacles attack from company sell desk
@@ -1957,8 +2272,14 @@ Stormy:StrikeAudio: / Stormy:StrikeAudioB:
 - SoundManager:AmbienceSource:VoiceCry
 - SoundManager:AmbienceSource:VoiceCry2
   - Ambience when inside
-- ReverbTriggers:ShipBumpSFX:VoiceHey
+- SoundManager:AmbienceSource:VoiceHey
 	Ambience when inside
+- SoundManager:AmbienceSource:v50MetalCreak1
+- SoundManager:AmbienceSource:v50MetalCreak2
+- SoundManager:AmbienceSource:v50MetalCreak3
+- SoundManager:AmbienceSourceNonDiagetic:v50Scuba1
+- SoundManager:AmbienceSourceNonDiagetic:v50Scuba2
+  
 	
 </details>
 
@@ -2539,7 +2860,7 @@ mimicSFX
   - VoiceSFX:PeeperEject_9_SFX
   - VoiceSFX:PeeperEject_11_SFX
   - VoiceSFX:PeeperEject_12_SFX
-    - De-attach to player
+    - Detach from player
   - VoiceSFX:PeeperJumping_1_SFX
   - VoiceSFX:PeeperJumping_2_SFX
   - VoiceSFX:PeeperJumping_3_SFX
@@ -2664,8 +2985,190 @@ mimicSFX
 
 - PlayerRagdollHeadBurst Variant:
   - ExplodeHeadSFX2:ExplodeHeadSecondarySFX
-    - Player death secondary sound
+    - Secondary sound after being killed
   - ExplodeHeadSFX:ExplodeHead
     - Player death: Killed by Football (Also used by Little Girl)
+
+</details>
+
+<details>
+<summary>MoreInteriors - 2.5.0</summary>
+
+- SM_Bld_Bunker_Wall_Curved_End_Concrete_Door_x2_01:SM_Bld_Bunker_Wall_Curved_End_Concrete_Door_01:DoorOpen2
+- SM_Bld_Bunker_Wall_Curved_End_Concrete_Door_x2_01:SM_Bld_Bunker_Wall_Curved_End_Concrete_Door_01:DoorClose2
+  - Large bunker doors
+
+</details>
+
+<details>
+<summary>Monster Plushies - 1.2.9</summary>
+
+- (Null):
+  - ItemAudio:Squeaky Toy Sound Effect (320 kbps)
+  - ItemAudio:Bracken pick up
+  - BrackenPlush:Bracken drop
+  - BrackenPlush:Brackensqueeze1
+  - BrackenPlush:Brackensqueeze1FAR
+  - BrackenPlush:Brackensqueeze2
+  - BrackenPlush:Brackensqueeze2FAR
+  - Bunkspidplush:Squeaky Toy Sound Effect (320 kbps)
+  - Bunkspidplush:spider squeeze1
+  - Bunkspidplush:spider squeeze1FAR
+  - Bunkspidplush:spider squeeze3
+  - Bunkspidplush:spider squeeze3FAR
+  - Bunkspidplush:spider squeeze4
+  - Bunkspidplush:spider squeeze4FAR
+  - ItemAudio:Coil head pick up 1
+  - CoilHeadPlush:Coil head drop 1
+  - CoilHeadPlush:coil1
+  - CoilHeadPlush:coil1FAR
+  - CoilHeadPlush:coil2
+  - CoilHeadPlush:coil2FAR
+  - CoilHeadPlush:coil3
+  - CoilHeadPlush:coil3FAR
+  - EyelessDog:Eyedog squeeze
+  - EyelessDog:Eyedog squeezeFAR
+  - EyelessDog:Squeaky Toy Sound Effect (320 kbps)
+  - ForestPlushie:GiantSqueeze
+  - ForestPlushie:GiantSqueezeFAR
+  - ForestPlushie:Squeaky Toy Sound Effect (320 kbps)
+  - ItemAudio:jesterpickup
+  - JesterPlushie:jesterdrop
+  - JesterPlushie:jesterinspect
+    - Recommended sound length: 4 seconds
+  - JesterPlushie:jesterinspectFAR
+    - Recommended sound length: 4 seconds
+  - Lootbugplush:Squeaky Toy Sound Effect (320 kbps)
+  - Lootbugplush:Yipeebugsqueeze
+  - Lootbugplush:YipeebugsqueezeFar
+  - NutCracker:Nut cracker squeeze
+  - NutCracker:Nut cracker squeezeFAR
+  - NutCracker:Squeaky Toy Sound Effect (320 kbps)
+  - Thumper:Squeaky Toy Sound Effect (320 kbps)
+  - Thumper:Thumper squeeze
+  - Thumper:Thumper squeezeFAR
+  - ComedyPlush:Squeaky Toy Sound Effect (320 kbps)
+  - ItemAudio:Comedy pick up
+  - ComedyPlush:Comedy Squeeze1
+  - ComedyPlush:Comedy Squeeze1FAR
+  - ComedyPlush:Comedy Squeeze2
+  - ComedyPlush:Comedy Squeeze2FAR
+  - ComedyPlush:Comedy Squeeze3
+  - ComedyPlush:Comedy Squeeze3FAR
+  - ItemAudio:Tragedy pick up
+  - TragedyPlush:Squeaky Toy Sound Effect (320 kbps)
+  - TragedyPlush:Tragedy squeeze1
+  - TragedyPlush:Tragedy squeeze1FAR
+  - TragedyPlush:Tragedy squeeze2
+  - TragedyPlush:Tragedy squeeze2FAR
+  - TragedyPlush:Tragedy squeeze3
+  - TragedyPlush:Tragedy squeeze3FAR
+  - TragedyPlush:Tragedy squeeze4
+  - TragedyPlush:Tragedy squeeze4FAR
+
+</details>
+
+<details>
+<summary>The Giant Specimens - 2.1.1</summary>
+
+- PinkGiant1: (Redwood)
+  - CreatureSFX:ClosePinkGiantStomp1
+  - CreatureSFX:ClosePinkGiantStomp2
+  - CreatureSFX:ClosePinkGiantStomp3
+  - CreatureSFX:PinkGiantMoroxideStep
+    - Footsteps
+  - CreatureSFX:CrunchySquish
+    - Step on player
+  - CreatureSFX:PinkGiantSpawning
+    - Spawning in
+  - CreatureVoice:ForestKeeperScream
+    - Pick up other creature
+  - CreatureVoice:RedwoodGiantRoar
+    - Spawning in
+
+- MouthBone: (Driftwood)
+  - CreatureVoice:Crispy_Stompies
+  - CreatureVoice:Crispy_stompie_Variant_2
+  - CreatureVoice:Crispy_stompie_Variant_3
+    - Chasing player footsteps
+  - CreatureVoice:DWDie
+    - Killed
+  - CreatureVoice:DWScream
+    - Scream when spotted player
+  - CreatureVoice:DWSpawn
+    - Spawning in
+  - CreatureVoice:Giant_Gets_His_Wood_Hit_Variant_1
+  - CreatureVoice:Giant_Gets_His_Wood_Hit_Variant_2
+  - CreatureVoice:Giant_Gets_His_Wood_Hit_Variant_3
+    - Take damage
+  - CreatureVoice:Walkie_stompie_Variant2
+  - CreatureVoice:Walkie_stompie_Variant3
+  - CreatureVoice:walkie_Stompie
+    - Calm footsteps
+
+</details>
+
+<details>
+<summary>Locker - 1.1.2</summary>
+
+- (Null):
+  - Locker:locker-activate
+    - Activation when touched, scanned, or near electrical equipment
+  - Locker:locker-ping
+    - Dinger when activated
+  - Locker:locker-chasing
+    - Moving towards player
+  - Locker:locker-reactivate
+    - Turn to chase player again after pausing
+  - Locker:locker-consume
+    - Player death: Killed by Locker
+  - Locker:locker-reset
+    - Stop chasing player
+
+</details>
+
+<details>
+<summary>Gnomes - 2.1.15</summary>
+
+- GnomeEnemyPrefab:
+  - CreatureSFX:Gnome Laugh
+    - Gnome local sound when gnome touches player
+
+- BlueGnomeEnemyPrefab:
+  - CreatureSFX:Gnome Laugh
+    - Gnome local sound when gnome touches player
+
+- (Null):
+  - GnomeItemPrefab:Gnome Laugh
+    - Occasional sound item makes
+  - VentEntrance:Gnome Laugh
+    - Exiting vent sound
+  
+- Audios:
+  - MovementAudio:Gnome Laugh
+    - Player local sound when player touched by gnome
+
+</details>
+
+<details>
+<summary>Oxygen - 1.5.5</summary>
+  
+- Audios:
+  - OxygenDefault:Inhale_1
+  - OxygenDefault:Inhale_2
+    - Calm inhales
+  - OxygenDefault:heavy_Inhale_1
+    - Out of breath/Stressed inhales
+  
+- ScavengerModelSuitParts:
+  - OxyCharger:OxyChargeSFX2
+    - Refill oxygen from ship canister
+
+- Oxy99:
+  - ItemGasSFX:HoldTZP
+  - ItemGasSFX:CanEmpty
+    - OxyBoost empty
+  - LocalHelmetSFX:ReleaseHelmetGas
+    - Use OxyBoost
 
 </details>
