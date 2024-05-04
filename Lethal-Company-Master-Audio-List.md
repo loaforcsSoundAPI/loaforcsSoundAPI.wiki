@@ -897,14 +897,13 @@ The list structure goes as follows:
   - CentipedeModel:Shriek1
   - CentipedeModel:Shriek2
     - Fall onto ground from ceiling
-    - Take damage
   - CentipedeModel:SlamGround
     - Hit ground after falling
 - CentipedeModel
   - VoiceSFX:monsterNoiseB (lowercase is not a mistake)
     - Begin falling from ceiling
 - MeatyHit
-  - Unknown!!!
+  - Take damage
 
 </details>
 
@@ -2331,7 +2330,7 @@ Stormy:StrikeAudio: / Stormy:StrikeAudioB:
 # Other mods
 
 <details>
-<summary>Diversity - 2.0.3</summary>
+<summary>Diversity - 2.1.0</summary>
 
 ***Diversity changes Bracken's 'AngerVoice:Angered' to 'AngerVoiceAudio:Angered'***
 
@@ -2445,6 +2444,27 @@ Speaker:
 - Cube.005:SpeakerAudio:Reaching_Quota_2
 - Cube.005:SpeakerAudio:Reaching_Quota_Again
 - Cube.005:SpeakerAudio:Reaching_Quota_Again_2
+
+Watcher: 
+
+Sound:banging1
+Sound:banging2
+Sound:blood splat1
+Sound:blood splat2
+Sound:blood splat3
+Watcher:Breathing:breathing
+Sound:get_hurt_1
+Sound:get_hurt_2
+Sound:get_hurt_4
+Sound:slam1
+Sound:slam2
+Sound:slam3
+Watcher:Sound:stab
+Sound:vent
+Sound:vent2
+Sound:vent3
+Sound:WatcehrScreech
+Sound:WatcherScream
 
 Provided by IntegrityChaos <1093317421714116750>
 
