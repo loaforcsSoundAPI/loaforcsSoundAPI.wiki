@@ -84,4 +84,4 @@ If there are no `Error` messages in the log instead of these entries, you've don
 
 
 ______________
-#### Let's move on to the basics of writing replacer files next. [(Next Page)](https://github.com/loaforcsSoundAPI/loaforcsSoundAPI/wiki/Basics)
+**Let's move on to the basics of writing replacer files next.** [(Next Page)](https://github.com/loaforcsSoundAPI/loaforcsSoundAPI/wiki/Basics)
