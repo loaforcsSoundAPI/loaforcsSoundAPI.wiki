@@ -1,3 +1,5 @@
+# Basics
+
 Go ahead and open the `examplereplacer.json` file you created before, and copy the following into it.
 
 ```
@@ -124,7 +126,7 @@ As with our `sound_pack.json` this is the bare minimum ***required*** for a repl
 
 Once you've filled the two sections, go ahead and start the game and see if your mod works. If it doesn't, there will likely be an Error in the BepInEx console, which should help you figure out what went wrong. ***Be careful with grammar, many things are case specific!***
 ______________
-### Multiple Replacers
+## Multiple Replacers
 
 You can create as many `replacer.json` files as you want and _even rename them_, but keep in mind each replacer increases load times and RAM usage, so only create new ones if necessary!
 
@@ -185,7 +187,7 @@ You can also include as many matchers as you want.
 		{
 			"matches": [
 			"*:EnemyKilledByPlayerVariation1",
-			"*:EnemyKilledByVariation2",
+			"*:EnemyKilledByPlayerVariation2",
 			],
 			"sounds": [
 				{
