@@ -82,4 +82,6 @@ The name value is ***required***, but can be different to the folder name. If yo
 
 If there are no `Error` messages in the log instead of these entries, you've done it correctly! (Or you've disabled logging Errors in BepInEx' console)
 
-Let's move on to the basics of writing replacer files next. [(Next Page)](https://github.com/loaforcsSoundAPI/loaforcsSoundAPI/wiki/Basics)
+
+______________
+#### Let's move on to the basics of writing replacer files next. [(Next Page)](https://github.com/loaforcsSoundAPI/loaforcsSoundAPI/wiki/Basics)
