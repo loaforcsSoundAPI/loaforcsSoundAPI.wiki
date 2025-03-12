@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **This page assumes you have BepInEx and SoundAPI installed and have loaded the game at least twice**
 > 
-> **It is also HEAVILY recommended you enable all types of logging in BepInEx' console through its configuration file**
+> **It is also HEAVILY recommended you enable all types of logging in BepInEx' console through its config(uration) file**
 > 
 > **If you end up struggling to follow this guide, there's no shame in downloading someone else's mod to learn from it**
 
@@ -55,7 +55,7 @@ If you plan on uploading your mod to Thunderstore, see the [Lethal Company Wiki]
 
 ## Getting the mod to load
 
-loaforcsSoundAPI automatically scans the `BepInEx/plugins` folder for any files named `sound_pack.json`. 
+LoaforcsSoundAPI automatically scans the `BepInEx/plugins` folder for any files named `sound_pack.json`. 
 
 The `sound_pack.json` will contain basic information about the mod, but all you need is the following.
 
@@ -64,7 +64,8 @@ The `sound_pack.json` will contain basic information about the mod, but all you 
     "name": "MySoundMod"
 }
 ```
-The name value is ***required***, but can be different to the folder name. If you now run the game, the following should appear in the BepInEx console:
+The name value is ***required***, but can be different to the folder name. <br/>
+If you now run the game, the following should appear in the BepInEx console:
 
 ```
 [Info   :me.loaforc.soundapi] Starting Sound-pack loading pipeline
