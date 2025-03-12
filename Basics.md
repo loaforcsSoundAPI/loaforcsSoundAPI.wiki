@@ -17,12 +17,15 @@ Go ahead and open the `examplereplacer.json` file you created before, and copy t
 }
 ```
 
+> [!TIP]
+> If using Notepad ++ pressing TAB allows for quicker creation of this ladder style formatting 
+
 Right now there are two elements missing from our replacer; the ***Match String*** and a ***Sound File***. 
 
-**A Sound File** can be found on the internet or made using the various programs listed at the beginning of this page, but it ***must*** be in `wav`, `ogg`, or `mp3` format. 
-`wav` is an uncompressed file format and thus boasts large filesizes. If you want to make sure your mod is quick to install, use files in `ogg` or `mp3` format. Files can easily be converted to other formats using an audio editor like [Audacity](https://www.audacityteam.org/) or websites like [CloudConvert](https://cloudconvert.com/)
-
-Be sure to place sound files in the `sounds` folder you previously created.
+**A Sound File** can be found on the internet or made using the various programs listed at the beginning of this page, but it ***must*** be in `wav`, `ogg`, or `mp3` format. <br/>
+`wav` is an uncompressed file format and thus boasts large filesizes. If you want to make sure your mod is quick to install, use files in `ogg` or `mp3` format. <br/>
+Files can easily be converted to other formats using an audio editor like [Audacity](https://www.audacityteam.org/) or websites like [CloudConvert](https://cloudconvert.com/). <br/>
+Be sure to place Sound Files in the `sounds` folder you previously created!
 
 **A Match String** can be found using SoundAPI itself or by decompiling the game, but doing both is recommended!
 
@@ -31,25 +34,26 @@ ______________
 
 The SoundAPI method is simple and gives you more usable information, however it can be more difficult to find certain Match Strings as they only appear when sounds play ingame.
 
-- **Step 1:** Find and open SoundAPI's configuration file (`me.loaforc.soundapi.cfg`) inside BepInEx' `config` folder 
+- **Step 1:** Find and open SoundAPI's config file (`me.loaforc.soundapi.cfg`) inside BepInEx' `config` folder 
   - Alternatively do this in the config section of your chosen mod manager
 - **Step 2:** Enable/set to "true" `MatchStrings` and `GenerateReports`
 - **Step 3:** Run the game and play until you hear the sound(s) you wish to replace play once
   - This part can likely be sped up with the help of other mods
-- **Step 4:** ***(Optional, but recommended)*** When you hear the sound you want to replace, check BepInEx' console for Match String Debug entries made by SoundAPI. These entries will appear the moment you hear the sound. Common sense is usually enough to figure out which entry refers to which sound.
-  - If you cannot see any Debug entries, check BepInEx' configuration file and enable Debug logging
+- **Step 4:** When you hear the sound you want to replace, check BepInEx' console for Match String Debug entries made by SoundAPI. These entries will appear the moment you hear the sound. Common sense is usually enough to figure out which entry refers to which sound.
+  - If you cannot see any Debug entries, check BepInEx' config file and enable Debug logging
 - **Step 5:** Find and open folder named "loaforc-loaforcsSoundAPI" inside BepInEx' `plugins` folder
 - **Step 6:** Open folder named "loaforcsSoundAPI", then open folder named "reports"
 - **Step 7:** Open most recently generated report(s)
 
 Within these report files is information on any sounds that played when you had the game open, among other things such as available conditions.
-Right now, all you need to do is find the Match String of the sound you wish to replace (See Step 4 or Decompiling method to find out which one it is). The match string will likely look similar to this `Enemy:EnemySounds:EnemyAttackPlayer`
+
+Right now, all you need to do is find the Match String of the sound you wish to replace (See Step 4 or Decompiling method to find out which one it is). <br/>
+The match string will likely look similar to this `Enemy:EnemySounds:EnemyAttackPlayer`
 
 > [!IMPORTANT]
 > SoundAPI uses up to three sections (`GameObject:AudioSource:SoundFile`) of specification for when a sound should be replaced, but if a Sound File is used in multiple places you may want to include an `AudioSource` and/or `GameObject` to specify when exactly it should be used.
 
-Once you've found your Match String, copy it into the Match String section.
-
+Once you've found your Match String, copy it into the Match String section. <br/>
 Then take *your replacement* Sound File and copy its name *and* format into the Sound File section.
 
 Your `examplereplacer.json` should now look something like this
@@ -75,17 +79,21 @@ Your `examplereplacer.json` should now look something like this
 ______________
 ### Decompiling method
 
-> [!IMPORTANT]
+> [!CAUTION]
 > This section will only cover decompiling Unity games using [AssetRipper](https://github.com/AssetRipper/AssetRipper/releases)
 > 
 > Developers may also prohibit/frown upon the decompiling of their game - especially if you *share* any decompiled files - so do this at your own risk
 
 
-First, open up AssetRipper and on the top toolbar go to File > Open Folder, and select "%GAMENAME%_Data", which you can find in the directory where the game is installed (if you don't know where your game is installed, just go to Steam, right click on the game in your library, and then go to Manage > Browse Local Files). 
+First, open up AssetRipper and on the top toolbar go to File > Open Folder, and select "%GAMENAME%_Data", which you can find in the directory where the game is installed. <br/>
+(if you don't know where your game is installed, just go to Steam, right click on the game in your library, and then go to Manage > Browse Local Files)
 
-Now, to extract ALL the audio files from the game, you need to find an AudioClip file in one of the available folders. Once you've found an AudioClip file, select it and at the top click on Export > Export All Files of Selected Type. Afterwards, select where you would like to save the audio files and click Select Folder. 
+Now, to extract ALL the audio files from the game, you need to find an AudioClip file in one of the available folders. <br/>
+Once you've found an AudioClip file, select it and at the top click on Export > Export All Files of Selected Type. <br/>
+Afterwards, select where you would like to save the audio files and click Select Folder. 
 
-Afterwards, go to the directory you exported the audio files to, and go to %GAMENAME%\ExportedProject\Assets\AudioClip, and there, you should be able to see all the audio files that are currently in the game! Feel free to copy these files somewhere else or to delete the .meta files.
+Now go to the directory you exported the audio files to, then go to %GAMENAME%\ExportedProject\Assets\AudioClip, and there you should be able to see all the audio files that are currently in the game! <br/>
+Feel free to copy these files somewhere else or to delete the .meta files.
 
 > Originally written by FutureSavior
 
@@ -94,8 +102,7 @@ You can now browse through these files to find the sound you want to replace, *b
 > [!IMPORTANT]
 > SoundAPI uses up to three sections (`GameObject:AudioSource:SoundFile`) of specification for when a sound should be replaced, but this method will only give you one of them; the `SoundFile`.
 
-Once you've found the sound you want to replace, copy its name into the Match String section.
-
+Once you've found the sound you want to replace, copy its name into the Match String section. <br/>
 Then take *your replacement* Sound File and copy its name *and* format into the Sound File section.
 
 Your `examplereplacer.json` should now look something like this
@@ -124,7 +131,10 @@ ______________
 
 As with our `sound_pack.json` this is the bare minimum ***required*** for a replacer to work
 
-Once you've filled the two sections, go ahead and start the game and see if your mod works. If it doesn't, there will likely be an Error in the BepInEx console, which should help you figure out what went wrong. ***Be careful with grammar, many things are case specific!***
+Once you've filled the two sections, go ahead and start the game and see if your mod works. <br/>
+If it doesn't, there will likely be an Error in the BepInEx console, which should help you figure out what went wrong. 
+
+***Be careful with grammar, many things are case specific!***
 ______________
 ## Multiple Replacers
 
@@ -234,9 +244,10 @@ Are used as separators between individual `Variable`s and `Function`s or the `Bl
 
 ### Functions
 
-Are Dictated by quotation marks `"` on both sides, followed by a colon `:`.
-(not to be confused with `GameObject:AudioSource:SoundFile`)
-There is list of specific `Function`s that are usable. Thus far we've used: "replacements", "matches", "sounds", "sound", and "weight"
+Are Dictated by quotation marks `"` on both sides, followed by a colon `:`. (not to be confused with `GameObject:AudioSource:SoundFile`)
+
+There may be `Function`s that are usable outside of this guide, which can be found in SoundAPI's generated reports. Read above sections to find them.<br/>
+Thus far we've used: "replacements", "matches", "sounds", "sound", and "weight" <br/>
 
 ### Variables
 
@@ -250,9 +261,11 @@ ______________
 
 ### Organizing Replacers
 
-`Replacer.json` files cannot be put into folders, however you can still organize them by renaming the `Replacer.json` file itself. For example; `Player.json`, `Enemy.json`, `Music.json`
+`Replacer.json` files cannot be put into folders, however you can still organize them by renaming the `Replacer.json` file itself. <br/>
+For example; `Player.json`, `Enemy.json`, `Music.json`
 
-You can also add numbers to the start of the name to group them further. For example; `1Player.json`, `1Weapons.json`, `1UI.json`, `2SpiderEnemy.json`, `2ZombieEnemy.json`, `3AmbientMusic.json`, `3BattleMusic,json`
+You can also add numbers to the start of the name to group them further. <br/>
+For example; `1Player.json`, `1Weapons.json`, `1UI.json`, `2SpiderEnemy.json`, `2ZombieEnemy.json`, `3AmbientMusic.json`, `3BattleMusic,json`
 
 ### Organizing Sounds
 
@@ -324,8 +337,7 @@ Sound files can be organized using folders. You can nest as many folders as you 
 
 In large projects - especially if working with other people - leaving comments can be very useful for quickly understanding what does what and how later in development.
 
-Comments can be created simply by adding `//` to the beginning of the comment.
-
+Comments can be created simply by adding `//` to the beginning of the comment.<br/>
 Try to avoid using special characters (such as `@#{&%=` ), as they can cause errors if not properly added!
 
 ```
@@ -363,6 +375,8 @@ Try to avoid using special characters (such as `@#{&%=` ), as they can cause err
 ```
 
 ______________
-This is all the basic knowledge you need to use SoundAPI! If you only want to change a few sounds, you can probably stop reading the guide here.
+This is all the basic knowledge you need to use SoundAPI! <br/>
+If you only want to change a few sounds, you can probably stop reading the guide here.
 
 If you want to create something more complicated, or just want to learn everything there is to know, you can do so in the Advanced page. [(Next Page)](https://github.com/loaforcsSoundAPI/loaforcsSoundAPI/wiki/Advanced)
+
