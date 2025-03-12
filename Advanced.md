@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > If you are reading this for the first time, read from top to bottom!
 >
-> The full list of available Functions can be found using SoundAPI. See the [Basics](https://github.com/loaforcsSoundAPI/loaforcsSoundAPI/wiki/Basics) page for how to find them.
+> The full list of available `Function`s can be found using SoundAPI. See the [Basics](https://github.com/loaforcsSoundAPI/loaforcsSoundAPI/wiki/Basics) page for how to find them.
 
 ## Conditions
 
@@ -13,7 +13,7 @@ With them you can further specify when sounds should and shouldn't be replaced b
 When activated a `Condition` will become TRUE. <br/>
 If a set of sounds/matchers are governed by the activated `Condition`, those sounds will start being replaced.
 
-Conditions can be placed in 3 specific positions within a replacer. You can only have one condition in one of these positions. If you want to check for multiple `Function`s, you need to use Logic Gates.
+`Condition`s can be placed in 3 specific positions within a replacer. You can only have one `Condition` in one of these positions. If you want to check for multiple `Function`s, you need to use Logic Gates.
 
 ```
 {
@@ -270,7 +270,7 @@ With this `Function` you can check if a certain mod is installed. The required `
 	]
 }
 ```
-This condition is activated when the specified mod is installed
+This `Condition` is activated when the specified mod is installed
 
 ## Counter
 
@@ -357,10 +357,11 @@ There are 4 different types of range operators:
 
 ## Check Every Frame
 
-This `Function` will re-validate all `Condition`s within a replacer every frame. This can be used to change sound whilst they are still playing, and is particularly useful with looping sounds/sounds that don't stop playing.
+This `Function` will re-validate all `Condition`s within a replacer every frame. <br/>
+This can be used to change sound whilst they are still playing, and is particularly useful with looping sounds/sounds that don't stop playing.
 
 > [!IMPORTANT]
-> This example uses Lethal Company specific Functions, but the principle is the same
+> This example uses Lethal Company specific `Function`s, but the principle is the same
 
 ```
 {
