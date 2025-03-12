@@ -257,7 +257,8 @@ ______________
 
 ## Keep things organized
 
-#### **If you plan on making a bigger mod organizing will make development easier in the long run!**
+> [!TIP]
+> If you plan on making a bigger mod organizing will make development easier in the long run!**
 
 ### Organizing Replacers
 
@@ -379,4 +380,3 @@ This is all the basic knowledge you need to use SoundAPI! <br/>
 If you only want to change a few sounds, you can probably stop reading the guide here.
 
 If you want to create something more complicated, or just want to learn everything there is to know, you can do so in the Advanced page. [(Next Page)](https://github.com/loaforcsSoundAPI/loaforcsSoundAPI/wiki/Advanced)
-
