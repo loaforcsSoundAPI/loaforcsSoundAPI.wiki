@@ -283,7 +283,7 @@ This `Condition` is activated when the specified mod is installed
 			"matches": "*:ZombieAttackPlayer",
 			"sounds": [
 				{
-					"sound": "Enemies/Zombie/MyAttackPlayerSound.ogg"
+					"sound": "Enemies/Zombie/MyAttackPlayerSound.ogg",
 					// This sound will only replace ZombieAttackPlayer the first time it plays
 					"condition": {
 						"type": "counter",
@@ -362,6 +362,9 @@ This can be used to change sound whilst they are still playing, and is particula
 
 > [!IMPORTANT]
 > This example uses Lethal Company specific `Function`s, but the principle is the same
+
+> [!CAUTION]
+> This function is broken as of v2.0.5 and will be fixed in a future version
 
 ```
 {
