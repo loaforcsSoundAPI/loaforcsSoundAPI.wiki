@@ -13,9 +13,14 @@ With them you can further specify when sounds should and shouldn't be replaced b
 When activated a `Condition` will become TRUE. <br/>
 If a set of sounds/matchers are governed by the activated `Condition`, those sounds will start being replaced.
 
-`Condition`s can be placed in 3 specific positions within a replacer. You can only have one `Condition` in one of these positions. If you want to check for multiple `Function`s, you need to use Logic Gates.
+`Condition`s can be placed in 3 specific positions within a replacer. You can only have one `Condition` in one of these positions. <br/>
+If you want to check for multiple `Function`s, you need to use Logic Gates.
 
-```
+<details open>
+
+<summary>(Click for Example)</summary>
+
+```json5
 {
 	// This condition governs everything within the replacer
 	// If FALSE nothing will be replaced
@@ -43,11 +48,19 @@ If a set of sounds/matchers are governed by the activated `Condition`, those sou
 }
 ```
 
+</details>
+
 ## Config
 
-SoundAPI can generate config files that allow the end user to choose which sounds are replaced. To do this, you need to add the following to a `Condition`
+SoundAPI can generate config files that allow the end user to choose which sounds are replaced. <br/>
+To do this, you need to add the following to a `Condition`. <br/>
+The condition will activate if TRUE unless otherwise specified!
 
-```
+<details open>
+
+<summary>(Click for Example)</summary>
+
+```json5
 {
 	"condition": {
 	"type": "config",
@@ -55,7 +68,6 @@ SoundAPI can generate config files that allow the end user to choose which sound
 	},
 	"replacements": [
 		{
-			// This checks for when the Zombie enemy attacks the Player 
 			"matches": "*:ZombieAttackPlayer",
 			"sounds": [
 				{
@@ -67,9 +79,15 @@ SoundAPI can generate config files that allow the end user to choose which sound
 }
 ```
 
+</details>
+
 We also need to modify `sound_pack.json` and add further information about what this config does
 
-```
+<details open>
+
+<summary>(Click for Example)</summary>
+
+```json5
 {
     "name": "MySoundMod"
     "config": {
@@ -80,9 +98,16 @@ We also need to modify `sound_pack.json` and add further information about what 
     }
 }
 ```
+
+</details>
+
 You can modify the `Category` and `Option` lines freely, but as before, try to organize them!
 
-```
+<details>
+
+<summary>(Click for Example)</summary>
+
+```json5
 {
     "name": "MySoundMod"
     "config": {
@@ -94,12 +119,18 @@ You can modify the `Category` and `Option` lines freely, but as before, try to o
 }
 ```
 
+</details>
+
 Configs can also be used to switch between alternative sounds. <br/>
 To do this, we need to use the `Value` `Function`. If the config is the same as whatever you wrote in `Value`, the `Condition` will be activated.
 
 Make sure to include available variation names in the description!
 
-```
+<details>
+
+<summary>(Click for Example)</summary>
+
+```json5
 {
     "name": "MySoundMod"
     "config": {
@@ -110,7 +141,7 @@ Make sure to include available variation names in the description!
     }
 }
 ```
-```
+```json5
 {
 	"replacements": [
 		{
@@ -140,8 +171,16 @@ Make sure to include available variation names in the description!
 	]
 }
 ```
+
+</details>
+
 You can also use `true` or `false` here. 
-```
+
+<details>
+
+<summary>(Click for Example)</summary>
+
+```json5
 {
 	"replacements": [
 		{
@@ -172,6 +211,8 @@ You can also use `true` or `false` here.
 }
 ```
 
+</details>
+
 > [!TIP]
 > Some `Variable`s do not need quotation marks `"`, such as `true` and `false`
 
@@ -181,7 +222,11 @@ You can also use `true` or `false` here.
 
 Some Logic Gates - like `NOT` gates - can only support one nested `Condition`
 
-```
+<details>
+
+<summary>(Click for Example)</summary>
+
+```json5
 {
 	"replacements": [
 		{
@@ -204,9 +249,16 @@ Some Logic Gates - like `NOT` gates - can only support one nested `Condition`
 	]
 }
 ```
+
+</details>
+
 Other gates - Like `AND` or `OR` gates - can support multiple `Condition`s.
 
-```
+<details>
+
+<summary>(Click for Example)</summary>
+
+```json5
 {
 	"replacements": [
 		{
@@ -237,6 +289,9 @@ Other gates - Like `AND` or `OR` gates - can support multiple `Condition`s.
 	]
 }
 ```
+
+</details>
+
 > [!IMPORTANT]
 > Notice the change from `Condition: {}` to `Conditions: []`
 >
@@ -246,13 +301,11 @@ Other gates - Like `AND` or `OR` gates - can support multiple `Condition`s.
 
 With this `Function` you can check if a certain mod is installed. The required `Variable` is the mod's GUID.
 
-> [!TIP]
-> A mod's GUID can usually be found in the "source" section of the Thunderstore page of the mod. 
-> 
-> Hit CTRL + F and search for `PLUGIN_GUID` to find it quickly!
+<details open>
 
+<summary>(Click for Example)</summary>
 
-```
+```json5
 {
 	"condition": {
 		"type": "mod_installed",
@@ -270,13 +323,26 @@ With this `Function` you can check if a certain mod is installed. The required `
 	]
 }
 ```
+
+</details>
+
 This `Condition` is activated when the specified mod is installed
+
+> [!TIP]
+> A mod's GUID can usually be found in the "source" section of the Thunderstore page of the mod. 
+> 
+> Hit CTRL + F and search for `PLUGIN_GUID` to find it quickly!
 
 ## Counter
 
-`Counter` can be used to count how many times a matched sound has been played thus far. The counter increases by 1 each time.
+`Counter` can be used to count how many times a matched sound has been played thus far. <br/> 
+The counter increases by 1 each time the sound is played.
 
-```
+<details open>
+
+<summary>(Click for Example)</summary>
+
+```json5
 {
 	"replacements": [
 		{
@@ -296,9 +362,15 @@ This `Condition` is activated when the specified mod is installed
 }
 ```
 
+</details>
+
 Optionally `resets_at` can be used to reset the counter. The reset is inclusive of the number it is set to.
 
-```
+<details>
+
+<summary>(Click for Example)</summary>
+
+```json5
 {
 	"replacements": [
 		{
@@ -319,6 +391,8 @@ Optionally `resets_at` can be used to reset the counter. The reset is inclusive 
 }
 ```
 
+</details>
+
 ## Constant
 
 TBD
@@ -335,7 +409,11 @@ There are 4 different types of range operators:
 - "5..15" returns true if the input is equal to or greater than 5 AND equal to or less than 15.
 - "..15" returns true if the input is equal to or less than 15.
 
-```
+<details>
+
+<summary>(Click for Example)</summary>
+
+```json5
 {
 	"replacements": [
 		{
@@ -355,18 +433,24 @@ There are 4 different types of range operators:
 }
 ```
 
+</details>
+
 ## Check Every Frame
 
 This `Function` will re-validate all `Condition`s within a replacer every frame. <br/>
 This can be used to change sound whilst they are still playing, and is particularly useful with looping sounds/sounds that don't stop playing.
 
 > [!IMPORTANT]
-> This example uses Lethal Company specific `Function`s, but the principle is the same
+> This (Click for Example) uses Lethal Company specific `Function`s, but the principle is the same
 
 > [!CAUTION]
 > This function is broken as of v2.0.5 and will be fixed in a future version
 
-```
+<details>
+
+<summary>(Click for Example)</summary>
+
+```json5
 {
     "update_every_frame": true,
 	"replacements": [
@@ -395,3 +479,5 @@ This can be used to change sound whilst they are still playing, and is particula
 	]
 }
 ```
+
+</details>
