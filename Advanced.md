@@ -5,7 +5,7 @@
 >
 > The full list of available `Function`s can be found using SoundAPI. See the [Basics](https://github.com/loaforcsSoundAPI/loaforcsSoundAPI/wiki/Basics) page for how to find them.
 
-## Conditions
+# Conditions
 
 `Condition`s are the glue of SoundAPI, what makes it powerful and easily adaptable. <br/>
 With them you can further specify when sounds should and shouldn't be replaced by using `Function`s.
@@ -50,7 +50,7 @@ If you want to check for multiple `Function`s, you need to use Logic Gates.
 
 </details>
 
-## Config
+# Config
 
 SoundAPI can generate config files that allow the end user to choose which sounds are replaced. <br/>
 To do this, you need to add the following to a `Condition`. <br/>
@@ -216,7 +216,7 @@ You can also use `true` or `false` here.
 > [!TIP]
 > Some `Variable`s do not need quotation marks `"`, such as `true` and `false`
 
-## Logic Gates
+# Logic Gates
 
 `Condition`s also support Logic Gates. This can be used to nest multiple `Condition`s into each other, among other things.
 
@@ -297,7 +297,7 @@ Other gates - Like `AND` or `OR` gates - can support multiple `Condition`s.
 >
 > This is once again because `Array`s are required when multiple `Variable`s or `Block`s need to be defined.
 
-## Mod Installed
+# Mod Installed
 
 With this `Function` you can check if a certain mod is installed. The required `Variable` is the mod's GUID.
 
@@ -333,7 +333,7 @@ This `Condition` is activated when the specified mod is installed
 > 
 > Hit CTRL + F and search for `PLUGIN_GUID` to find it quickly!
 
-## Counter
+# Counter
 
 `Counter` can be used to count how many times a matched sound has been played thus far. <br/> 
 The counter increases by 1 each time the sound is played.
@@ -393,11 +393,11 @@ Optionally `resets_at` can be used to reset the counter. The reset is inclusive 
 
 </details>
 
-## Constant
+# Constant
 
 TBD
 
-## Range Operator
+# Range Operator
 
 This can be used to specify a range of values instead of just one. <br/>
 Without the range operator if we wanted to check for values between 0 and 50, we would need to do an OR `Condition` with 50 different value checks (not to mention if it isn't just whole numbers!).
@@ -435,13 +435,13 @@ There are 4 different types of range operators:
 
 </details>
 
-## Check Every Frame
+# Check Every Frame
 
 This `Function` will re-validate all `Condition`s within a replacer every frame. <br/>
 This can be used to change sound whilst they are still playing, and is particularly useful with looping sounds/sounds that don't stop playing.
 
 > [!IMPORTANT]
-> This (Click for Example) uses Lethal Company specific `Function`s, but the principle is the same
+> This example uses Lethal Company specific `Function`s, but the principle is the same
 
 > [!CAUTION]
 > This function is broken as of v2.0.5 and will be fixed in a future version
